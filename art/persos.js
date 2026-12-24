@@ -201,7 +201,7 @@ const goutte = (x, y, k) => vol(C([{ x, y: y - 9 * k, c: 1 }, { x: x + 4 * k, y:
 const veine = (x, y, k) => { const d = 'M-2-8Q-2-2-8-2M2-8Q2-2 8-2M-8 2Q-2 2-2 8M8 2Q2 2 2 8'; return G(`translate(${r(x)} ${r(y)}) rotate(12) scale(${k})`, fil(d, 5.6) + fil(d, 2.8, '#ff3d3d')); };
 /* e, centre haut de la tête (x,y), demi-largeur R, échelle k, côté s */
 function signes(e, x, y, R, k, s) {
-  s = s || 1; k = k || 1;
+  s = s || 1; k = k || 1; if (e === 'surprise') y = Math.max(y, 27);
   switch (e) {
     case 'surprise': return goutte(x - s * R * 1.02, y + R * .55, k) + traits([[-.35, -.35], [.15, -.5], [.65, -.32]].map(p => `${r(x + s * p[0] * R)},${r(y + p[1] * R * .5 - 3)} ${r(x + s * p[0] * R * 1.5)},${r(y + p[1] * R * 1.25 - 4)}`).join('|'), 3.4 * k);
     case 'colere': return veine(x + s * R * .72, y + R * .12, k);
@@ -552,7 +552,11 @@ window.PERSOS = {
     return feuille(() => D(e || 'neutre'));
   },
   buste(id, e, look) {
-    const v = CADRES[id] || '60 0 120 120';
+    let v = CADRES[id] || '60 0 120 120';
+    if (e === 'ko') { // la tête penche : le cadre la suit
+      const b = v.split(' '), m = /^(muffle|shush|blank|zip|cork|mute|murk|hush|bouchon)/.test(id) ? 14 : -14;
+      v = [+b[0] + m, +b[1] + 3, b[2], b[3]].join(' ');
+    }
     if (id === 'hero') return hero(look, e, v);
     const D = DESSINS[id]; return feuille(() => D ? D(e || 'neutre') : '', v);
   },

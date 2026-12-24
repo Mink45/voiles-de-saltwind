@@ -12,7 +12,7 @@ body { font: 600 17px/1.4 Grandstander, "Comic Neue", system-ui, sans-serif; col
 button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; touch-action: manipulation; }
 button:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible, [tabindex]:focus-visible { outline: 4px solid var(--turquoise); outline-offset: 2px; }
 h1, h2, h3 { font-family: Bangers, sans-serif; font-weight: 400; letter-spacing: .03em; line-height: 1.08; text-wrap: balance; }
-svg { display: block; } .petit { font-size: .86em; opacity: .85; } .fort { font-size: 1.15em; font-weight: 700; }
+svg { display: block; } svg.perso { overflow: visible; } .pouvoir svg.perso, .tete svg.perso, .prof svg.perso, .tete-hero svg.perso, .medaillon svg.perso { overflow: hidden; } .petit { font-size: .86em; opacity: .85; } .fort { font-size: 1.15em; font-weight: 700; }
 input, textarea { font: inherit; font-size: 17px; color: inherit; -webkit-user-select: text; user-select: text; }
 
 /* boutons encrés */
