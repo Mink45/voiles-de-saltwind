@@ -11,7 +11,7 @@ ILES.push({
   {qui:"sam", en:"Ding, ding! Careful! A tram is coming! I'm Sam, the driver.", fr:"Ding, ding ! Attention ! Un tram arrive ! Je suis Sam, la conductrice."},
   {qui:"sam", en:"Miss Murk is hiding our street signs in the fog. And our question words, too!", fr:"Miss Murk cache nos panneaux de rue dans le brouillard. Et nos mots interrogatifs aussi !"},
   {qui:"hero", en:"So nobody can ask the way?", fr:"Alors personne ne peut demander son chemin ?"},
-  {qui:"sam", en:"Nobody! My passengers are going round and round. That man is looking for his house… since Tuesday!", fr:"Personne ! Mes passagers tournent en rond. Cet homme cherche sa maison… depuis mardi !"},
+  {qui:"sam", en:"Nobody! My passengers are going round and round. That man can't find his house. He left it on Tuesday!", fr:"Personne ! Mes passagers tournent en rond. Cet homme ne trouve plus sa maison. Il l’a quittée mardi !"},
   {qui:"odette", en:"Fog? Lost people? This is a job for a lighthouse keeper.", fr:"Du brouillard ? Des gens perdus ? Voilà un travail pour une gardienne de phare."},
   {qui:"pip", en:"Hold my wing, {NOM}, and let's ask some questions!", fr:"Tiens-moi l’aile, {NOM}, et allons poser des questions !"}
  ],
@@ -35,7 +35,7 @@ ILES.push({
     {id:"fog-swimming-pool", en:"swimming pool", fr:"piscine", e:null, alt:["pool"], ph:"There is a shark in the swimming pool!", phfr:"Il y a un requin dans la piscine !", astuce:""},
     {id:"fog-square", en:"square", fr:"place (en ville)", e:null, alt:[], ph:"We meet in the square.", phfr:"On se retrouve sur la place.", astuce:"square, c’est aussi un carré."},
     {id:"fog-building", en:"building", fr:"bâtiment", e:"🏢", alt:[], ph:"This building has got ten floors.", phfr:"Ce bâtiment a dix étages.", astuce:"Le U est muet : « bil-ding »."},
-    {id:"fog-cinema", en:"cinema", fr:"cinéma", e:null, alt:[], ph:"Let's go to the cinema!", phfr:"Allons au cinéma !", astuce:"En anglais américain : movie theater."}
+    {id:"fog-cinema", en:"cinema", fr:"cinéma", e:null, alt:["movie theater"], ph:"Let's go to the cinema!", phfr:"Allons au cinéma !", astuce:"En anglais américain : movie theater."}
    ]
   },
   {
@@ -47,12 +47,12 @@ ILES.push({
     {id:"fog-bus-stop", en:"bus stop", fr:"arrêt de bus", e:"🚏", alt:[], ph:"I'm waiting at the bus stop.", phfr:"J’attends à l’arrêt de bus.", astuce:""},
     {id:"fog-tram", en:"tram", fr:"tramway", e:"🚋", alt:[], ph:"Sam's tram is late.", phfr:"Le tramway de Sam est en retard.", astuce:""},
     {id:"fog-train", en:"train", fr:"train", e:"🚆", alt:[], ph:"This train goes to the sea.", phfr:"Ce train va à la mer.", astuce:"Même mot, mais on prononce « tréïne »."},
-    {id:"fog-plane", en:"plane", fr:"avion", e:"✈️", alt:["aeroplane"], ph:"A puffin is not a plane!", phfr:"Un macareux n’est pas un avion !", astuce:""},
+    {id:"fog-plane", en:"plane", fr:"avion", e:"✈️", alt:["aeroplane", "airplane"], ph:"A puffin is not a plane!", phfr:"Un macareux n’est pas un avion !", astuce:""},
     {id:"fog-boat", en:"boat", fr:"bateau", e:"⛵", alt:[], ph:"Our boat is called the Marmalade.", phfr:"Notre bateau s’appelle le Marmalade.", astuce:"Le « oa » se prononce « oh-ou »."},
     {id:"fog-bike", en:"bike", fr:"vélo", e:"🚲", alt:["bicycle"], ph:"I go to school by bike.", phfr:"Je vais à l’école à vélo.", astuce:"by + transport : by bike, by bus, by train."},
-    {id:"fog-motorbike", en:"motorbike", fr:"moto", e:"🏍️", alt:[], ph:"Nana has got a fast motorbike.", phfr:"Nana a une moto rapide.", astuce:""},
+    {id:"fog-motorbike", en:"motorbike", fr:"moto", e:"🏍️", alt:["motorcycle"], ph:"Nana has got a fast motorbike.", phfr:"Nana a une moto rapide.", astuce:""},
     {id:"fog-lorry", en:"lorry", fr:"camion", e:"🚚", alt:["truck"], ph:"The lorry is full of cheese.", phfr:"Le camion est plein de fromage.", astuce:"En anglais américain : truck."},
-    {id:"fog-underground", en:"underground", fr:"métro", e:"🚇", alt:["tube", "subway"], ph:"The underground is under the city.", phfr:"Le métro est sous la ville.", astuce:"under + ground : sous le sol. À Londres, on dit aussi « the Tube »."},
+    {id:"fog-underground", en:"underground", fr:"métro", e:"🚇", alt:["tube", "subway", "metro"], ph:"The underground is under the city.", phfr:"Le métro est sous la ville.", astuce:"under + ground : sous le sol. À Londres, on dit aussi « the Tube »."},
     {id:"fog-ticket", en:"ticket", fr:"billet, ticket", e:"🎫", alt:[], ph:"I'd like a ticket to the castle.", phfr:"Je voudrais un billet pour le château.", astuce:""},
     {id:"fog-road", en:"road", fr:"route", e:"🛣️", alt:[], ph:"Look before you cross the road.", phfr:"Regarde avant de traverser la route.", astuce:""},
     {id:"fog-traffic-lights", en:"traffic lights", fr:"feux (de circulation)", e:"🚦", alt:[], ph:"The traffic lights are red.", phfr:"Les feux sont rouges.", astuce:""},
@@ -64,20 +64,20 @@ ILES.push({
    id:"fog-3",
    nom:"Les métiers",
    mots:[
-    {id:"fog-job", en:"job", fr:"métier", e:null, alt:[], ph:"Pirate is a great job!", phfr:"Pirate, c’est un super métier !", astuce:""},
+    {id:"fog-job", en:"job", fr:"métier", e:null, alt:[], ph:"I'm a pirate. It's a great job!", phfr:"Je suis pirate. C’est un super métier !", astuce:""},
     {id:"fog-doctor", en:"doctor", fr:"médecin", e:"👩‍⚕️", alt:[], ph:"The doctor is very kind.", phfr:"Le médecin est très gentil.", astuce:"Toujours avec un article : she is A doctor."},
     {id:"fog-nurse", en:"nurse", fr:"infirmier, infirmière", e:null, alt:[], ph:"My brother is a nurse.", phfr:"Mon frère est infirmier.", astuce:"Le même mot pour un homme ou une femme."},
-    {id:"fog-vet", en:"vet", fr:"vétérinaire", e:null, alt:[], ph:"The vet likes tortoises.", phfr:"Le vétérinaire aime les tortues.", astuce:""},
-    {id:"fog-firefighter", en:"firefighter", fr:"pompier, pompière", e:"👩‍🚒", alt:["fireman"], ph:"The firefighter has got a big hat.", phfr:"Le pompier a un grand casque.", astuce:"fire = feu, fighter = combattant."},
+    {id:"fog-vet", en:"vet", fr:"vétérinaire", e:null, alt:["veterinarian"], ph:"The vet likes turtles.", phfr:"Le vétérinaire aime les tortues.", astuce:""},
+    {id:"fog-firefighter", en:"firefighter", fr:"pompier, pompière", e:"👩‍🚒", alt:["fireman", "firewoman"], ph:"The firefighter has got a big helmet.", phfr:"Le pompier a un grand casque.", astuce:"fire = feu, fighter = combattant."},
     {id:"fog-police-officer", en:"police officer", fr:"policier, policière", e:"👮", alt:["policeman", "policewoman"], ph:"The police officer is looking for a thief.", phfr:"La policière cherche un voleur.", astuce:""},
     {id:"fog-farmer", en:"farmer", fr:"agriculteur, agricultrice", e:"👩‍🌾", alt:[], ph:"The farmer has got fifty sheep.", phfr:"L’agriculteur a cinquante moutons.", astuce:""},
-    {id:"fog-cook", en:"cook", fr:"cuisinier, cuisinière", e:"👩‍🍳", alt:["chef"], ph:"The cook is making a soup.", phfr:"La cuisinière prépare une soupe.", astuce:"Piège : « a cooker », c’est l’appareil pour cuire !"},
+    {id:"fog-cook", en:"cook", fr:"cuisinier, cuisinière", e:"👩‍🍳", alt:["chef"], ph:"The cook is making soup.", phfr:"La cuisinière prépare une soupe.", astuce:"Piège : « a cooker », c’est l’appareil pour cuire !"},
     {id:"fog-baker", en:"baker", fr:"boulanger, boulangère", e:null, alt:[], ph:"The baker makes hot bread.", phfr:"Le boulanger fait du pain chaud.", astuce:""},
     {id:"fog-driver", en:"driver", fr:"conducteur, conductrice", e:null, alt:[], ph:"Sam is a tram driver.", phfr:"Sam est conductrice de tram.", astuce:"drive + r : celui ou celle qui conduit."},
     {id:"fog-sailor", en:"sailor", fr:"marin", e:null, alt:[], ph:"This sailor can't swim!", phfr:"Ce marin ne sait pas nager !", astuce:"De la même famille que sail, la voile."},
     {id:"fog-builder", en:"builder", fr:"maçon, maçonne", e:"👷", alt:[], ph:"The builder is on the roof.", phfr:"Le maçon est sur le toit.", astuce:"build = construire."},
     {id:"fog-waiter", en:"waiter", fr:"serveur (au restaurant)", e:null, alt:[], ph:"The waiter has got my soup.", phfr:"Le serveur a ma soupe.", astuce:"Pour une femme, on dit « waitress »."},
-    {id:"fog-actor", en:"actor", fr:"acteur, actrice", e:null, alt:[], ph:"My cat is a brilliant actor.", phfr:"Mon chat est un acteur génial.", astuce:"Pour une femme : actor ou actress."},
+    {id:"fog-actor", en:"actor", fr:"acteur, actrice", e:null, alt:["actress"], ph:"My cat is a brilliant actor.", phfr:"Mon chat est un acteur génial.", astuce:"Pour une femme : actor ou actress."},
     {id:"fog-hairdresser", en:"hairdresser", fr:"coiffeur, coiffeuse", e:null, alt:[], ph:"Bolt is scared of the hairdresser.", phfr:"Bolt a peur du coiffeur.", astuce:"hair = cheveux."},
     {id:"fog-scientist", en:"scientist", fr:"scientifique", e:"👩‍🔬", alt:[], ph:"The scientist has got a green potion.", phfr:"La scientifique a une potion verte.", astuce:""}
    ]
@@ -94,7 +94,7 @@ ILES.push({
     {id:"fog-follow", en:"follow", fr:"suivre", e:null, alt:[], ph:"Follow that tram!", phfr:"Suivez ce tram !", astuce:""},
     {id:"fog-corner", en:"corner", fr:"coin (de la rue)", e:null, alt:[], ph:"The café is on the corner.", phfr:"Le café est au coin de la rue.", astuce:"Au football, on tire un « corner » depuis le coin !"},
     {id:"fog-opposite", en:"opposite", fr:"en face de", e:null, alt:[], ph:"The museum is opposite the park.", phfr:"Le musée est en face du parc.", astuce:"Sans « of » : opposite the park."},
-    {id:"fog-near", en:"near", fr:"près de", e:null, alt:[], ph:"Is there a bakery near here?", phfr:"Y a-t-il une boulangerie près d’ici ?", astuce:"Sans « of » non plus : near the park."},
+    {id:"fog-near", en:"near", fr:"près de", e:null, alt:["close to"], ph:"Is there a bakery near here?", phfr:"Y a-t-il une boulangerie près d’ici ?", astuce:"Sans « of » non plus : near the park."},
     {id:"fog-far", en:"far", fr:"loin", e:null, alt:[], ph:"The castle isn't far.", phfr:"Le château n’est pas loin.", astuce:""},
     {id:"fog-lost", en:"lost", fr:"perdu", e:null, alt:[], ph:"Excuse me, I'm lost.", phfr:"Excusez-moi, je suis perdue.", astuce:""},
     {id:"fog-map", en:"map", fr:"plan, carte (géographique)", e:"🗺️", alt:[], ph:"Rook has got a map in his pocket.", phfr:"Rook a une carte dans sa poche.", astuce:""},
@@ -154,7 +154,7 @@ ILES.push({
    id:"motsinterrogatifs",
    nom:"Les mots interrogatifs",
    lecon:{
-    regle:"<b>Who</b> = qui, <b>What</b> = que / quel, <b>Where</b> = où, <b>When</b> = quand, <b>Why</b> = pourquoi, <b>How</b> = comment. Le mot interrogatif se place <b>en premier</b>, puis vient l’auxiliaire (is, are, do, does), puis le sujet : <b>Where does</b> Sam live? How forme aussi des équipes : <b>How old</b>, <b>How far</b>, <b>How often</b>…",
+    regle:"<b>Who</b> = qui, <b>What</b> = que / quel, <b>Where</b> = où, <b>When</b> = quand, <b>Why</b> = pourquoi, <b>How</b> = comment. Le mot interrogatif se place <b>en premier</b>, puis vient l’auxiliaire (is, are, do, does), puis le sujet : <b>Where does</b> Sam live? Mais quand Who est lui-même le sujet, pas de do ni does : <b>Who drives</b> the tram? How forme aussi des équipes : <b>How old</b>, <b>How far</b>, <b>How often</b>…",
     exemples:[
      {en:"Where is the station?", fr:"Où est la gare ?"},
      {en:"Who is that man?", fr:"Qui est cet homme ?"},
@@ -329,7 +329,7 @@ ILES.push({
     {
      consigne:"Dis que tu es une pirate.",
      choix:[
-      {en:"I'm pirate.", ok:false, fr:"", pourquoi:"Devant un métier, l’anglais met toujours « a » : I’m a pirate."},
+      {en:"I'm pirate.", ok:false, fr:"", pourquoi:"Pour dire son métier, l’anglais met « a » (ou « an » devant une voyelle) : I’m a pirate, I’m an actor."},
       {en:"I'm a pirate.", ok:true, fr:"Je suis une pirate."},
       {en:"I have a pirate.", ok:false, fr:"J’ai une pirate.", pourquoi:"« I have » veut dire « j’ai ». Pour ton métier, utilise le verbe be : I’m a pirate."}
      ]
@@ -339,7 +339,7 @@ ILES.push({
      consigne:"Dis que c’est ton équipage.",
      choix:[
       {en:"They're my crew.", ok:true, fr:"C’est mon équipage."},
-      {en:"Their my crew.", ok:false, fr:"", pourquoi:"Ça se prononce presque pareil, mais « their » veut dire « leur ». Ici, il faut « they’re » = they are."},
+      {en:"Their my crew.", ok:false, fr:"", pourquoi:"Ça se prononce pareil, mais « their » veut dire « leur ». Ici, il faut « they’re » = they are."},
       {en:"There my crew.", ok:false, fr:"", pourquoi:"« there » veut dire « là ». « Ce sont » se dit « they’re » = they are."}
      ]
     },
@@ -398,7 +398,7 @@ ILES.push({
    {qui:"pip", en:"Soap?! This is very strange. {NOM}, blow this fog away!", fr:"Savon ?! C’est très étrange. {NOM}, souffle-moi ce brouillard !"}
   ],
   apres:[
-   {qui:"murk", en:"The sun! It's shining on my umbrella! It's… it's quite pretty.", fr:"Le soleil ! Il brille sur mon ombrelle ! C’est… c’est plutôt joli."},
+   {qui:"murk", en:"The sun! It's shining on my umbrella! It's… it's quite pretty.", fr:"Le soleil ! Il brille sur mon parapluie ! C’est… c’est plutôt joli."},
    {qui:"sam", en:"Look, everybody! Those are our streets! And this is my nose!", fr:"Regardez, tout le monde ! Ce sont nos rues ! Et ça, c’est mon nez !"},
    {qui:"murk", en:"Take the echo shell. And be careful: the Silent Citadel is near.", fr:"Prenez le coquillage-écho. Et soyez prudents : la Citadelle Silencieuse est proche."},
    {qui:"pip", en:"Seven shells. Only one more, {NOM}…", fr:"Sept coquillages. Plus qu’un seul, {NOM}…"}
@@ -407,7 +407,7 @@ ILES.push({
    {en:"Are you lost, little pirate? How sad!", fr:"Tu es perdue, petite pirate ? Comme c’est triste !"},
    {en:"I'm not wet, I'm elegant!", fr:"Je ne suis pas mouillée, je suis élégante !"},
    {en:"Don't shout! You are making holes in my fog!", fr:"Ne crie pas ! Tu fais des trous dans mon brouillard !"},
-   {en:"Where is my umbrella? Oh no… a question!", fr:"Où est mon ombrelle ? Oh non… une question !"}
+   {en:"Where is my umbrella? Oh no… a question!", fr:"Où est mon parapluie ? Oh non… une question !"}
   ]
  },
  recrue:{

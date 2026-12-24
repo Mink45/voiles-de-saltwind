@@ -2,12 +2,32 @@
 "use strict";
 const norme = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[.!?,]/g, "").replace(/\s+/g, " ").trim();
 const regEn = m => new RegExp("(^|[^A-Za-z])(" + m.en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![A-Za-z])", "i");
+/* « don't » et « do not » sont la même réponse : on compare les formes longues */
+const longue = s => norme(s).replace(/\bcan't\b|\bcannot\b/g, "can not").replace(/\bwon't\b/g, "will not").replace(/n't\b/g, " not").replace(/\b(i)'m\b/g, "$1 am").replace(/'re\b/g, " are").replace(/'ve\b/g, " have").replace(/'ll\b/g, " will").replace(/\b(i|you|he|she|it|we|they)'d\b/g, "$1 would").replace(/\b(he|she|it|that|there|here|what|where|who|how|when|why)'s\b/g, "$1 is").trim();
+/** anglais juste, mais ce n'est pas la tournure travaillée : on le dit, sans compter d'erreur */
+function justeAussi(t, s) {
+  if (!t) return false; const v = norme(s), r = norme(t.r);
+  if ({ "have got": ["have"], "has got": ["has"], "haven't got": ["don't have", "do not have"], "hasn't got": ["doesn't have", "does not have"] }[r]?.includes(v)) return "C’est juste aussi ! Ici, entraîne-toi avec <b class='en'>got</b>.";
+  if (/\?/.test(t.q) && ["some", "any"].includes(r) && ["some", "any"].includes(v)) return r === "any" ? "Dans une question, <b class='en'>some</b> s’entend aussi. Ici, entraîne-toi avec <b class='en'>any</b>." : "<b class='en'>Any</b> s’entend aussi. Mais quand on propose quelque chose, on préfère <b class='en'>some</b>.";
+  if (/ing$/.test(r) && /\b(like|love|hate)s?\b/.test(t.q) && /^to [a-z]+$/.test(v) && distance(v.slice(3), r.slice(0, -3)) <= 1) return "C’est juste aussi ! Ici, entraîne-toi avec <b class='en'>-ing</b>.";
+  return false;
+}
+/* sens français d'un mot, un par un : « gros, grand (en hauteur) » → gros · grand */
+const sensFr = (m, nu) => m.fr.toLowerCase().split(/[,;]/).map(x => (nu ? x.replace(/\(.*?\)/g, "") : x).trim()).filter(Boolean);
+/** vrai si les deux mots pourraient être justes tous les deux ; dans une phrase, les précisions entre parenthèses ne se voient pas */
+function memeSens(a, b, phrase) {
+  if (phrase) { const s = sensFr(b, true); return sensFr(a, true).some(x => s.includes(x)); }
+  const pre = m => sensFr(m).map(x => [x.replace(/\(.*?\)/g, "").trim(), /\(/.test(x)]), s = pre(b); return pre(a).some(([x, p]) => s.some(([y, q]) => x === y && !(p && q)));
+}
+/* images qu'on peut confondre à l'oreille (« bird » : 🐦 ou 🦜 ?) : jamais proposées ensemble en réponse */
+const IMAGES_PROCHES = ["🐦🦜", "⛄❄️🥶", "⛈️🌧️🌩️", "☀️🌞🥵", "🏖️🏝️🌊", "📖📓", "🖊️✏️✍️", "🚆🚇🚋", "🚌🚏", "🕰️⏰", "🥩🍗", "😃😂🤗", "🙁😭", "😮😱", "👩‍⚕️👩‍🔬", "🌉🏢", "🧃🥛", "🏠🏫"];
+const imageNette = mot => m => !!m.e && !IMAGES_PROCHES.some(g => g.includes(m.e) && g.includes(mot.e));
 const nbChoix = n => n < 1.3 ? 2 : n < 2.6 ? 3 : 4;
 
 /** mauvaises réponses : éloignées quand c'est difficile pour elle, proches quand elle est à l'aise */
 function leurres(mot, n, niv, filtre = () => true) {
   const ile = ARCHIPEL[mot.ile - 1], prises = new Set([mot.fr.toLowerCase(), mot.en.toLowerCase()]), r = [];
-  const bons = l => l.filter(m => m.id !== mot.id && filtre(m) && !(m.alt || []).includes(mot.en) && !(mot.alt || []).includes(m.en) && (!m.e || m.e !== mot.e));
+  const bons = l => l.filter(m => m.id !== mot.id && filtre(m) && !(m.alt || []).includes(mot.en) && !(mot.alt || []).includes(m.en) && !memeSens(mot, m) && (!m.e || m.e !== mot.e));
   const lot = bons(ile.lots[mot.rangLot].mots), proche = m => distance(m.en, mot.en) / Math.max(m.en.length, mot.en.length) - (m.en[0] === mot.en[0] ? .25 : 0);
   let ordre = niv >= 3 ? [...lot].sort((a, b) => proche(a) - proche(b)).slice(0, n + 3) : melange(lot);
   if (niv >= 3) ordre = melange(ordre).concat(melange(lot));
@@ -34,8 +54,8 @@ function typePour(mot, facile) {
 function questionMot(mot, type) {
   const q = { genre: "mot", type, mot, dom: TYPES_MOT[type].dom, dit: mot.en }, niv = niveau(q.dom);
   if (["image", "sens", "ecoute", "phrase"].includes(type)) {
-    let faux = leurres(mot, nbChoix(niv) - 1, niv);
-    if (type === "ecoute" && mot.e && Math.random() < .6) { const f = leurres(mot, nbChoix(niv) - 1, niv, m => m.e); if (f.length) { faux = f; q.images = true; } }
+    let faux = leurres(mot, nbChoix(niv) - 1, niv, type === "phrase" ? m => !memeSens(mot, m, true) : undefined);
+    if (type === "ecoute" && mot.e && Math.random() < .6) { const f = leurres(mot, nbChoix(niv) - 1, niv, imageNette(mot)); if (f.length) { faux = f; q.images = true; } }
     q.choix = melange([mot, ...faux]).map(m => ({ mot: m, ok: m === mot }));
   }
   return q;
@@ -56,10 +76,10 @@ function questionGram(g, type, forcer) {
   return q;
 }
 const COMMUNS = new Set("the a an my your his her our their it he she we you they this that these those there here is are am was were do does did don't can can't have has what where who when why how which please there's it's he's she's we're they're you're what's where's some no yes".split(" "));
-/** découpe une phrase en étiquettes ; à bon niveau, la majuscule et le point ne trahissent plus l'ordre */
+/** découpe une phrase en étiquettes ; à bon niveau, la majuscule et le point ne trahissent plus l'ordre (sauf There : « behind us there were… » serait juste aussi) */
 function prepOrdre(o, niv) {
   let mots = o.en.split(" ");
-  if (niv >= 2.8) { const d = mots[0].toLowerCase(); if (COMMUNS.has(d)) mots[0] = d; mots[mots.length - 1] = mots[mots.length - 1].replace(/[.!]$/, ""); }
+  if (niv >= 2.8) { const d = mots[0].toLowerCase(); if (COMMUNS.has(d) && !(d === "there" && !o.en.endsWith("?"))) mots[0] = d; mots[mots.length - 1] = mots[mots.length - 1].replace(/[.!]$/, ""); }
   let etiq = mots.map((t, i) => ({ t, i })), g = 0; do etiq = melange(etiq); while (mots.length > 2 && etiq.every((x, i) => x.t === mots[i]) && g++ < 9);
   return { mots, etiq };
 }
@@ -97,7 +117,7 @@ const boutonLent = (txt, qui) => `<button class="b-son petit" data-dire="${echap
 document.addEventListener("click", e => { const b = e.target.closest("[data-dire]"); if (b) { e.stopPropagation(); b.classList.remove("bat"); void b.offsetWidth; b.classList.add("bat"); Voix.dire(b.dataset.dire, { qui: b.dataset.qui, lent: !!b.dataset.lent }); } });
 const visuel = m => m.e ? `<span class="visuel${/^[0-9]+$/.test(m.e) ? " chiffre" : ""}">${m.e}</span>` : "";
 
-const CONSIGNES = { image: "Comment dit-on en anglais ?", sens: "Que veut dire ce mot ?", ecoute: "Écoute bien. C’est quoi ?", phrase: "Quel mot manque ?", lettres: "Écris le mot en anglais", dictee: "Écris le mot en anglais", trou: "Complète la phrase", ordre: "Remets les mots dans l’ordre", juste: "Quelle phrase est correcte ?", ecrire: "Écris ce qui manque" };
+const CONSIGNES = { image: "Comment dit-on en anglais ?", sens: "Que veut dire ce mot ?", ecoute: "Écoute bien. C’est quoi ?", phrase: "Quel mot manque ?", lettres: "Écris le mot en anglais", dictee: "Écris le mot en anglais", trou: "Complète la phrase", ordre: "Remets les mots dans l’ordre", juste: "Quelle phrase traduit bien le français ?", ecrire: "Écris ce qui manque" };
 
 /** clavier dessiné par le jeu : pas de correction automatique qui donnerait la réponse */
 function clavier(surTouche, attendu) {
@@ -186,10 +206,10 @@ function poser(panneau, q, { prise = {}, pendant = () => {} } = {}) {
     }
     /* écriture libre */
     if (q.type === "dictee" || q.type === "ecrire") {
-      let s = ""; const bon = [bonne, ...(m && m.alt || [])].map(norme), vue = el("div", { class: "saisie en" }), ok = el("button", { class: "btn valider", onclick: () => touche("ok") }, "Valider");
-      const montre = () => { vue.innerHTML = s ? echap(s).replace(/ /g, "&nbsp;") + "<i></i>" : "<i></i>"; ok.disabled = !s.trim(); };
-      const touche = x => { if (clos) return; if (x === "eff") s = s.slice(0, -1); else if (x === "ok") { if (!s.trim()) return; if (bon.includes(norme(s))) return terminer(true); const d = Math.min(...bon.map(b => distance(norme(s), b))); return rate(d === 1 ? "Presque ! Il y a une seule lettre à changer." : `Ça commence par <b class="en">${echap(bonne.slice(0, bonne.length > 4 ? 2 : 1))}…</b> (${bonne.length} signes)`); } else if (s.length < 22) { s += x; Son.toc(); } montre(); };
-      zone.append(vue, clavier(touche, bonne), ok); montre();
+      let s = ""; const bon = [bonne, ...((m ? m.alt : q.trou.aussi) || [])].map(norme), vue = el("div", { class: "saisie en" }), ok = el("button", { class: "btn valider", onclick: () => touche("ok") }, "Valider");
+      const montre = () => { vue.innerHTML = echap(s).replace(/ /g, "&nbsp;") + "<i></i>" + `<em aria-hidden="true">${echap(bonne.slice(s.length).replace(/[a-z]/gi, "·")).replace(/ /g, "&nbsp;&nbsp;")}</em>`; ok.disabled = !s.trim(); };
+      const touche = x => { if (clos) return; if (x === "eff") s = s.slice(0, -1); else if (x === "ok") { if (!s.trim()) return; if (bon.includes(norme(s)) || bon.map(longue).includes(longue(s))) return terminer(true); const autre = justeAussi(q.trou, s); if (autre) { retour.innerHTML = `<div class="indice">${autre}</div>`; s = ""; return montre(); } const d = Math.min(...bon.map(b => distance(norme(s), b))); return rate(d === 1 ? "Presque ! Il y a une seule lettre à changer." : `Ça commence par <b class="en">${echap(bonne.slice(0, bonne.length > 4 ? 2 : 1))}…</b> (${bonne.length} signes)`); } else if (s.length < 30) { s += x; Son.toc(); } montre(); };
+      zone.append(vue, clavier(touche, m ? bon.join("") : " '"), ok); montre();
       prise.lettre = (nb = 1) => { aide = true; let k = 0; while (k < s.length && s[k].toLowerCase() === (bonne[k] || "").toLowerCase()) k++; s = bonne.slice(0, k + nb).toLowerCase(); montre(); return true; };
     }
     /* phrase à reconstruire */

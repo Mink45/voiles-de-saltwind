@@ -150,7 +150,7 @@ async function canonnade(ctx) {
   for (let i = 0; i < TOTAL; i++) {
     U.infos.textContent = `${i + 1}/${TOTAL}`; const base = res.suivante(), m = poser.courante = base.mot, ne = niveau("ecoute"), n = borne(nbChoix(ne) + (ne > 3.8 ? 1 : 0), 2, innerHeight < 480 ? 4 : 5);
     const inverse = P.reglages.voix ? Math.random() < .3 : true, dom = inverse ? "mots" : "ecoute"; // inversé : on lit le français, on vise l'anglais
-    let f = leurres(m, n - 1, ne), mode = inverse ? "en" : ne < 2 ? "en" : m.e && f.every(x => x.e) ? "image" : hasard(["fr", "en"]); if (mode === "image" || (!inverse && ne < 2.4 && m.e)) { const g = leurres(m, n - 1, ne, x => x.e); if (g.length === n - 1) { f = g; mode = ne < 2 ? "double" : "image"; } else if (mode === "image") mode = "fr"; }
+    let f = leurres(m, n - 1, ne), mode = inverse ? "en" : ne < 2 ? "en" : m.e && f.every(imageNette(m)) ? "image" : hasard(["fr", "en"]); if (mode === "image" || (!inverse && ne < 2.4 && m.e)) { const g = leurres(m, n - 1, ne, imageNette(m)); if (g.length === n - 1) { f = g; mode = ne < 2 ? "double" : "image"; } else if (mode === "image") mode = "fr"; }
     vises.innerHTML = inverse ? `<span>Vise : <b>${echap(m.fr)}</b></span>` : `${boutonSon(m.en)}<span>Écoute et vise la bonne voile</span>${boutonLent(m.en)}`; if (!inverse) Voix.dire(m.en);
     const Z = DECORS.ZONE_VOILE, duree = (16 - ne * 2.1) * 1000 * (flux.ko >= 2 ? 1.4 : 1), cibles = melange([m, ...f]), t0 = performance.now(); let essais = 0, visible = true;
     const r = await suivre(new Promise(fini => {

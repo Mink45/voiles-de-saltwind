@@ -7,7 +7,7 @@ arrivee:[
  {qui:"tess", en:"Look at the houses! They are old boats, upside down!", fr:"Regardez les maisons ! Ce sont de vieux bateaux à l’envers !"},
  {qui:"gus", en:"Hello, hello! I'm Gus. Careful, there's a crab in my beard.", fr:"Bonjour, bonjour ! Je suis Gus. Attention, il y a un crabe dans ma barbe."},
  {qui:"pip", en:"Hello, Gus! What's the problem here?", fr:"Bonjour, Gus ! Quel est le problème, ici ?"},
- {qui:"gus", en:"Madam Shush! She has got our family words. Who is this girl? My sister? My uncle?", fr:"Madam Shush ! Elle a pris nos mots de la famille. Qui est cette fille ? Ma sœur ? Mon oncle ?"},
+ {qui:"gus", en:"Madam Shush! She has got our family words. Who is this girl? My sister? My uncle?", fr:"Madam Shush ! C’est elle qui a nos mots de la famille. Qui est cette fille ? Ma sœur ? Mon oncle ?"},
  {qui:"tess", en:"Oh dear. That's a goat, Gus.", fr:"Oh là là. Ça, c’est une chèvre, Gus."},
  {qui:"gus", en:"You see? It's terrible! Please help us, {NOM}!", fr:"Tu vois ? C’est terrible ! Aide-nous, s’il te plaît, {NOM} !"},
  {qui:"pip", en:"Megaphone ready, {NOM}? Then follow the seagulls... and mind the goat!", fr:"Porte-voix prêt, {NOM} ? Alors suis les mouettes… et attention à la chèvre !"}
@@ -15,12 +15,12 @@ arrivee:[
 lots:[
  {id:"clan-1", nom:"La famille", mots:[
   {id:"family", en:"family", fr:"famille", e:"👪", alt:[], ph:"My family is very big.", phfr:"Ma famille est très grande.", astuce:""},
-  {id:"mother", en:"mother", fr:"mère", e:null, alt:["mum","mummy"], ph:"My mother is a pirate.", phfr:"Ma mère est pirate.", astuce:"Pour « maman », on dit mum."},
+  {id:"mother", en:"mother", fr:"mère", e:null, alt:["mum", "mummy", "mom"], ph:"My mother is a pirate.", phfr:"Ma mère est pirate.", astuce:"Pour « maman », on dit mum."},
   {id:"father", en:"father", fr:"père", e:null, alt:["dad","daddy"], ph:"His father is a captain.", phfr:"Son père est capitaine.", astuce:"Pour « papa », on dit dad."},
   {id:"parents", en:"parents", fr:"parents (père et mère)", e:null, alt:[], ph:"My parents are on the island.", phfr:"Mes parents sont sur l’île.", astuce:"On prononce le s final, et l’accent est au début : PArents."},
   {id:"sister", en:"sister", fr:"sœur", e:null, alt:[], ph:"Tess has got a little sister.", phfr:"Tess a une petite sœur.", astuce:""},
   {id:"brother", en:"brother", fr:"frère", e:null, alt:[], ph:"My brother is very noisy.", phfr:"Mon frère est très bruyant.", astuce:"Le th fait vibrer la langue entre les dents."},
-  {id:"grandmother", en:"grandmother", fr:"grand-mère", e:"👵", alt:["grandma","granny"], ph:"My grandmother is eighty.", phfr:"Ma grand-mère a quatre-vingts ans.", astuce:"Pour « mamie », on dit granny ou grandma."},
+  {id:"grandmother", en:"grandmother", fr:"grand-mère", e:"👵", alt:["grandma", "granny", "gran", "nan"], ph:"My grandmother is eighty.", phfr:"Ma grand-mère a quatre-vingts ans.", astuce:"Pour « mamie », on dit granny ou grandma."},
   {id:"grandfather", en:"grandfather", fr:"grand-père", e:"👴", alt:["grandad","granddad","grandpa"], ph:"Her grandfather is a fisherman.", phfr:"Son grand-père est pêcheur.", astuce:"Pour « papi », on dit grandad ou grandpa."},
   {id:"uncle", en:"uncle", fr:"oncle", e:null, alt:[], ph:"My uncle has got a red boat.", phfr:"Mon oncle a un bateau rouge.", astuce:""},
   {id:"aunt", en:"aunt", fr:"tante", e:null, alt:["auntie"], ph:"My aunt is funny.", phfr:"Ma tante est drôle.", astuce:"Le u ne s’entend pas : en Angleterre, on dit « ânnt »."},
@@ -56,34 +56,34 @@ lots:[
   {id:"nose", en:"nose", fr:"nez", e:"👃", alt:[], ph:"The dog has got a black nose.", phfr:"Le chien a le nez noir.", astuce:""},
   {id:"mouth", en:"mouth", fr:"bouche", e:"👄", alt:[], ph:"The fish is in his mouth.", phfr:"Le poisson est dans sa bouche.", astuce:""},
   {id:"tooth", en:"tooth", fr:"dent", e:"🦷", alt:[], ph:"The shark has got a gold tooth.", phfr:"Le requin a une dent en or.", astuce:"Une tooth, des teeth."},
-  {id:"tongue", en:"tongue", fr:"langue (dans la bouche)", e:"👅", alt:[], ph:"My tongue is blue!", phfr:"Ma langue est bleue !", astuce:"Se prononce « tong », sans le -ue. La langue qu’on parle, c’est language."},
+  {id:"tongue", en:"tongue", fr:"langue (dans la bouche)", e:"👅", alt:[], ph:"My tongue is blue!", phfr:"Ma langue est bleue !", astuce:"Rime avec young : on n’entend pas le -ue. La langue qu’on parle, c’est language."},
   {id:"hair", en:"hair", fr:"cheveux", e:null, alt:[], ph:"Tess has got brown hair.", phfr:"Tess a les cheveux bruns.", astuce:"Pas de s pour les cheveux : hair reste au singulier."},
   {id:"beard", en:"beard", fr:"barbe", e:"🧔", alt:[], ph:"A crab is in his beard.", phfr:"Un crabe est dans sa barbe.", astuce:""},
-  {id:"moustache", en:"moustache", fr:"moustache", e:null, alt:[], ph:"My uncle has got a moustache.", phfr:"Mon oncle a une moustache.", astuce:""},
+  {id:"moustache", en:"moustache", fr:"moustache", e:null, alt:["mustache"], ph:"My uncle has got a moustache.", phfr:"Mon oncle a une moustache.", astuce:""},
   {id:"glasses", en:"glasses", fr:"lunettes", e:"👓", alt:[], ph:"Her glasses are very big.", phfr:"Ses lunettes sont très grandes.", astuce:"Glass = verre. Les lunettes, ce sont deux verres !"},
   {id:"freckles", en:"freckles", fr:"taches de rousseur", e:null, alt:[], ph:"My cousin has got freckles.", phfr:"Ma cousine a des taches de rousseur.", astuce:""},
   {id:"long", en:"long", fr:"long", e:null, alt:[], ph:"Madam Shush has got long legs.", phfr:"Madam Shush a de longues jambes.", astuce:""},
   {id:"short", en:"short", fr:"court", e:null, alt:[], ph:"Pip has got short legs.", phfr:"Pip a les pattes courtes.", astuce:"Un short est un pantalon… court !"},
-  {id:"curly", en:"curly", fr:"bouclé, frisé", e:null, alt:[], ph:"The sheep has got curly hair.", phfr:"Le mouton a les poils frisés.", astuce:""},
+  {id:"curly", en:"curly", fr:"bouclé, frisé", e:null, alt:[], ph:"My cousin has got curly hair.", phfr:"Mon cousin a les cheveux frisés.", astuce:""},
   {id:"straight", en:"straight", fr:"raide (cheveux)", e:null, alt:[], ph:"My sister has got straight hair.", phfr:"Ma sœur a les cheveux raides.", astuce:"Le gh est muet : « stréït »."}
  ]},
  {id:"clan-4", nom:"Décrire quelqu’un", mots:[
-  {id:"big", en:"big", fr:"gros, grand", e:null, alt:[], ph:"The whale is big.", phfr:"La baleine est grosse.", astuce:""},
-  {id:"small", en:"small", fr:"petit", e:null, alt:[], ph:"Pip is small but brave.", phfr:"Pip est petit mais courageux.", astuce:""},
+  {id:"big", en:"big", fr:"gros, grand", e:null, alt:["large"], ph:"The whale is big.", phfr:"La baleine est grosse.", astuce:""},
+  {id:"small", en:"small", fr:"petit", e:null, alt:["little"], ph:"Pip is small but brave.", phfr:"Pip est petit mais courageux.", astuce:""},
   {id:"tall", en:"tall", fr:"grand (en hauteur)", e:null, alt:[], ph:"My father is tall.", phfr:"Mon père est grand.", astuce:"Pour une personne : tall. Pour une baleine : big !"},
   {id:"young", en:"young", fr:"jeune", e:null, alt:[], ph:"The baby walrus is very young.", phfr:"Le bébé morse est très jeune.", astuce:""},
   {id:"old", en:"old", fr:"vieux, âgé", e:null, alt:[], ph:"Moss is a very old turtle.", phfr:"Moss est une très vieille tortue.", astuce:"Tu le connais déjà : How old are you?"},
   {id:"strong", en:"strong", fr:"fort, costaud", e:"🏋️", alt:[], ph:"My grandmother is very strong.", phfr:"Ma grand-mère est très forte.", astuce:""},
-  {id:"beautiful", en:"beautiful", fr:"beau", e:null, alt:[], ph:"The sea is beautiful.", phfr:"La mer est belle.", astuce:"Au début, pense à « beauté » : b-e-a-u."},
+  {id:"beautiful", en:"beautiful", fr:"beau", e:null, alt:["handsome", "pretty", "lovely"], ph:"The sea is beautiful.", phfr:"La mer est belle.", astuce:"Au début, pense à « beauté » : b-e-a-u."},
   {id:"ugly", en:"ugly", fr:"laid, moche", e:null, alt:[], ph:"This hat is ugly!", phfr:"Ce chapeau est moche !", astuce:""},
-  {id:"kind", en:"kind", fr:"gentil", e:null, alt:[], ph:"Gus is kind to the goat.", phfr:"Gus est gentil avec la chèvre.", astuce:"Rime avec find : « kaïnd »."},
+  {id:"kind", en:"kind", fr:"gentil", e:null, alt:["nice"], ph:"Gus is kind to the goat.", phfr:"Gus est gentil avec la chèvre.", astuce:"Rime avec find : « kaïnd »."},
   {id:"funny", en:"funny", fr:"drôle", e:null, alt:[], ph:"My brother is funny.", phfr:"Mon frère est drôle.", astuce:""},
   {id:"shy", en:"shy", fr:"timide", e:null, alt:[], ph:"The little crab is shy.", phfr:"Le petit crabe est timide.", astuce:""},
-  {id:"clever", en:"clever", fr:"intelligent, malin", e:null, alt:[], ph:"Tess is very clever.", phfr:"Tess est très intelligente.", astuce:""},
-  {id:"brave", en:"brave", fr:"courageux", e:null, alt:[], ph:"You are brave, Captain!", phfr:"Tu es courageuse, capitaine !", astuce:"Faux ami : brave ne veut pas dire « brave type », mais courageux."},
+  {id:"clever", en:"clever", fr:"intelligent, malin", e:null, alt:["intelligent", "smart"], ph:"Tess is very clever.", phfr:"Tess est très intelligente.", astuce:""},
+  {id:"brave", en:"brave", fr:"courageux", e:null, alt:["courageous"], ph:"You are brave, Captain!", phfr:"Tu es courageuse, capitaine !", astuce:"Faux ami : brave ne veut pas dire « brave type », mais courageux."},
   {id:"lazy", en:"lazy", fr:"paresseux", e:null, alt:[], ph:"The cat is lazy today.", phfr:"Le chat est paresseux aujourd’hui.", astuce:""},
-  {id:"noisy", en:"noisy", fr:"bruyant", e:"🔊", alt:[], ph:"Pip is a noisy bird.", phfr:"Pip est un oiseau bruyant.", astuce:"Noise = le bruit."},
-  {id:"quiet", en:"quiet", fr:"silencieux, calme", e:"🤫", alt:[], ph:"The cove is very quiet.", phfr:"La crique est très silencieuse.", astuce:"Ne confonds pas avec quite (assez) : ici, le e est avant le t."}
+  {id:"noisy", en:"noisy", fr:"bruyant", e:"🔊", alt:["loud"], ph:"Pip is a noisy bird.", phfr:"Pip est un oiseau bruyant.", astuce:"Noise = le bruit."},
+  {id:"quiet", en:"quiet", fr:"silencieux, calme", e:"🤫", alt:["silent", "calm"], ph:"The cove is very quiet.", phfr:"La crique est très silencieuse.", astuce:"Ne confonds pas avec quite (assez) : ici, le e est avant le t."}
  ]}
 ],
 grammaire:[
@@ -92,7 +92,7 @@ grammaire:[
    exemples:[
     {en:"I've got a parrot. (= I have got)", fr:"J’ai un perroquet."},
     {en:"Gus has got a long beard.", fr:"Gus a une longue barbe."},
-    {en:"Pip hasn't got teeth.", fr:"Pip n’a pas de dents."},
+    {en:"Pip hasn't got any teeth.", fr:"Pip n’a pas de dents."},
     {en:"Have you got a sister? Yes, I have.", fr:"As-tu une sœur ? Oui."}
    ],
    piege:"Avec he, she et it, have devient has : My sister has got, et jamais my sister have got."},
@@ -106,7 +106,7 @@ grammaire:[
    {q:"I ___ a brother.", r:"haven't got", faux:["hasn't got","am not"], fr:"Je n’ai pas de frère.", pourquoi:"Avec I, la forme négative est haven’t got.", n:2},
    {q:"___ you got a cousin?", r:"Have", faux:["Has","Are"], fr:"As-tu un cousin ?", pourquoi:"La question commence par Have, et got reste après le sujet.", n:2},
    {q:"___ Tess got green eyes?", r:"Has", faux:["Have","Is"], fr:"Tess a-t-elle les yeux verts ?", pourquoi:"Tess = she : la question commence par Has.", n:2},
-   {q:"Madam Shush ___ friends.", r:"hasn't got", faux:["haven't got","isn't"], fr:"Madam Shush n’a pas d’amis.", pourquoi:"Madam Shush = she, donc hasn’t got. Pauvre Madam Shush !", n:2},
+   {q:"Madam Shush ___ any friends.", r:"hasn't got", faux:["haven't got","isn't"], fr:"Madam Shush n’a pas d’amis.", pourquoi:"Madam Shush = she, donc hasn’t got. Pauvre Madam Shush !", n:2},
    {q:"Moss has ___ a garden on his back.", r:"got", faux:["get","gets"], fr:"Moss a un jardin sur le dos.", pourquoi:"Avoir se dit en deux morceaux : has + got.", n:2},
    {q:"Have you got a sister? Yes, I ___.", r:"have", faux:["got","am","has"], fr:"As-tu une sœur ? Oui.", pourquoi:"La réponse courte reprend le premier mot de la question : Yes, I have.", n:2},
    {q:"Has Gus got a goat? Yes, he ___.", r:"has", faux:["have","got","is"], fr:"Gus a-t-il une chèvre ? Oui.", pourquoi:"Has he…? Yes, he has : on reprend has, sans got.", n:3},
@@ -127,7 +127,7 @@ grammaire:[
    {en:"The octopus has got a very small mouth.", fr:"La pieuvre a une très petite bouche.", n:3}
   ]},
  {id:"possessifs", nom:"Mon, ton, son : les possessifs",
-  lecon:{regle:"<b>my</b> = mon, ma, mes ; <b>your</b> = ton, ta, tes (ou votre) ; <b>our</b> = notre ; <b>their</b> = leur. Pour « son, sa, ses », regarde <b>à qui</b> appartient la chose : à un garçon, <b>his</b> ; à une fille, <b>her</b> ; à un animal ou un objet, <b>its</b>.",
+  lecon:{regle:"<b>my</b> = mon, ma, mes ; <b>your</b> = ton, ta, tes (ou votre) ; <b>our</b> = notre ; <b>their</b> = leur. Pour « son, sa, ses », regarde <b>à qui</b> appartient la chose : à un garçon, <b>his</b> ; à une fille, <b>her</b> ; à un objet ou à un animal qu’on ne connaît pas, <b>its</b>.",
    exemples:[
     {en:"Tess loves her father.", fr:"Tess aime son père."},
     {en:"Gus loves his mother.", fr:"Gus aime sa mère."},
@@ -177,14 +177,14 @@ grammaire:[
   trous:[
    {q:"This is ___ hat.", r:"Pip's", faux:["Pip","the Pip's"], fr:"C’est le chapeau de Pip.", pourquoi:"Le propriétaire prend ’s : Pip’s hat.", n:1},
    {q:"My ___ boat is red.", r:"brother's", faux:["brother","brothers"], fr:"Le bateau de mon frère est rouge.", pourquoi:"Mon frère est le propriétaire : on ajoute ’s, avec l’apostrophe.", n:1},
-   {q:"___ beard is very long.", r:"Gus's", faux:["Gus","The Gus's"], fr:"La barbe de Gus est très longue.", pourquoi:"Même si le prénom finit par s, on peut ajouter ’s : Gus’s beard.", n:1},
-   {q:"Where is ___ glove?", r:"Tess's", faux:["Tess","the Tess's"], fr:"Où est le gant de Tess ?", pourquoi:"La propriétaire est Tess : Tess’s glove, sans the devant un prénom.", n:1},
+   {q:"___ beard is very long.", r:"Gus's", aussi:["Gus'"], faux:["Gus","The Gus's"], fr:"La barbe de Gus est très longue.", pourquoi:"Même si le prénom finit par s, on peut ajouter ’s : Gus’s beard.", n:1},
+   {q:"Where is ___ glove?", r:"Tess's", aussi:["Tess'"], faux:["Tess","the Tess's"], fr:"Où est le gant de Tess ?", pourquoi:"La propriétaire est Tess : Tess’s glove, sans the devant un prénom.", n:1},
    {q:"My ___ name is Ana.", r:"mother's", faux:["mother","mothers"], fr:"Le nom de ma mère est Ana.", pourquoi:"Le nom appartient à ma mère : my mother’s name.", n:1},
    {q:"It's the ___ hat.", r:"captain's", faux:["captain","captains"], fr:"C’est le chapeau du capitaine.", pourquoi:"Le capitaine est le propriétaire : on ajoute ’s.", n:1},
    {q:"He is ___.", r:"Olive's father", faux:["the father Olive","Olive father"], fr:"C’est le père d’Olive.", pourquoi:"Le propriétaire vient en premier, avec ’s : Olive’s father.", n:2},
-   {q:"___ are green.", r:"Tess's eyes", faux:["The eyes Tess","Tess eyes"], fr:"Les yeux de Tess sont verts.", pourquoi:"D’abord la propriétaire + ’s, puis la chose : Tess’s eyes.", n:2},
+   {q:"___ are green.", r:"Tess's eyes", aussi:["Tess' eyes"], faux:["The eyes Tess","Tess eyes"], fr:"Les yeux de Tess sont verts.", pourquoi:"D’abord la propriétaire + ’s, puis la chose : Tess’s eyes.", n:2},
    {q:"The ___ nose is cold.", r:"dog's", faux:["dog","dogs"], fr:"Le museau du chien est froid.", pourquoi:"Les animaux aussi peuvent être propriétaires : the dog’s nose.", n:2},
-   {q:"My father's mother is my ___.", r:"grandmother", faux:["aunt","sister"], fr:"La mère de mon père est ma grand-mère.", pourquoi:"My father’s mother = la mère de mon père : c’est ma grand-mère.", n:2},
+   {q:"My father's mother is my ___.", r:"grandmother", aussi:["grandma", "granny", "gran", "nan"], faux:["aunt","sister"], fr:"La mère de mon père est ma grand-mère.", pourquoi:"My father’s mother = la mère de mon père : c’est ma grand-mère.", n:2},
    {q:"My mother's brother is my ___.", r:"uncle", faux:["cousin","grandfather"], fr:"Le frère de ma mère est mon oncle.", pourquoi:"My mother’s brother = le frère de ma mère : c’est mon oncle.", n:2},
    {q:"Is this ___ fan?", r:"Madam Shush's", faux:["Madam Shush","the Madam Shush's"], fr:"Est-ce que c’est l’éventail de Madam Shush ?", pourquoi:"On ajoute ’s à la fin du nom complet, sans the devant.", n:2},
    {q:"It's my ___ house.", r:"grandparents'", faux:["grandparents's","grandparents"], fr:"C’est la maison de mes grands-parents.", pourquoi:"Grandparents finit déjà par le s du pluriel : on ajoute seulement l’apostrophe.", n:3},
@@ -240,7 +240,7 @@ dialogues:[
   {qui:"gus", en:"Thank you! Her name is Duchess. Please don't touch her hat.", fr:"Merci ! Elle s’appelle Duchesse. S’il te plaît, ne touche pas à son chapeau."}
  ]},
  {id:"clan-d2", titre:"Avez-vous vu Madam Shush ?", qui:"gus", tours:[
-  {qui:"gus", en:"Shhh! A spy is in the cove. Is it a man or a woman?", fr:"Chut ! Une espionne est dans la crique. C’est un homme ou une femme ?"},
+  {qui:"gus", en:"Shhh! There's a spy in the cove. Is it a man or a woman?", fr:"Chut ! Quelqu’un nous espionne dans la crique. C’est un homme ou une femme ?"},
   {consigne:"Dis que c’est une femme.", choix:[
    {en:"It's an woman.", ok:false, fr:"", pourquoi:"Woman commence par un son de consonne (w) : a woman."},
    {en:"It's a woman.", ok:true, fr:"C’est une femme."},
@@ -248,7 +248,7 @@ dialogues:[
   ]},
   {qui:"gus", en:"Is she tall or short?", fr:"Est-elle grande ou petite ?"},
   {consigne:"Dis qu’elle est très grande.", choix:[
-   {en:"She's got very tall.", ok:false, fr:"", pourquoi:"Pour décrire quelqu’un avec un adjectif, on utilise be : She’s very tall."},
+   {en:"She has very tall.", ok:false, fr:"", pourquoi:"Pour décrire quelqu’un avec un adjectif, on utilise be : She’s very tall."},
    {en:"She's very short.", ok:false, fr:"Elle est très petite.", pourquoi:"Short, c’est petit. Grande se dit tall."},
    {en:"She's very tall.", ok:true, fr:"Elle est très grande."}
   ]},
@@ -256,7 +256,7 @@ dialogues:[
   {consigne:"Dis qu’elle a les cheveux gris.", choix:[
    {en:"She's got grey hair.", ok:true, fr:"Elle a les cheveux gris."},
    {en:"She's got hair grey.", ok:false, fr:"", pourquoi:"L’adjectif se place avant le nom : grey hair."},
-   {en:"She's got grey hairs.", ok:false, fr:"Elle a quelques poils gris.", pourquoi:"Pour les cheveux en général, hair ne prend pas de s."}
+   {en:"She's got grey hairs.", ok:false, fr:"Elle a quelques cheveux gris.", pourquoi:"Pour les cheveux en général, hair ne prend pas de s."}
   ]},
   {qui:"gus", en:"Has she got glasses?", fr:"A-t-elle des lunettes ?"},
   {consigne:"Réponds non, avec une réponse courte.", choix:[

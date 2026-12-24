@@ -26,14 +26,14 @@ ILES.push({
     {id:"clock-have-a-shower", en:"have a shower", fr:"prendre une douche", e:"🚿", alt:["take a shower"], ph:"I have a shower in the morning.", phfr:"Je prends une douche le matin.", astuce:"On utilise have (« avoir ») pour prendre une douche ou un repas."},
     {id:"clock-brush-teeth", en:"brush your teeth", fr:"se brosser les dents", e:"🪥", alt:["brush my teeth"], ph:"Brush your teeth, Bolt!", phfr:"Brosse-toi les dents, Bolt !", astuce:"Une dent : a tooth. Des dents : teeth."},
     {id:"clock-go-to-school", en:"go to school", fr:"aller à l’école", e:null, alt:[], ph:"We go to school by boat.", phfr:"Nous allons à l’école en bateau.", astuce:"Sans « the » : go to school."},
-    {id:"clock-go-home", en:"go home", fr:"rentrer à la maison", e:null, alt:[], ph:"It's late, let's go home.", phfr:"Il est tard, rentrons à la maison.", astuce:"Pas de « to » devant home : go home."},
-    {id:"clock-do-homework", en:"do homework", fr:"faire ses devoirs", e:null, alt:["do my homework", "do your homework"], ph:"I do homework with Rook.", phfr:"Je fais mes devoirs avec Rook.", astuce:"homework n’a jamais de -s."},
+    {id:"clock-go-home", en:"go home", fr:"rentrer à la maison", e:null, alt:["come home", "go back home", "get home"], ph:"It's late, let's go home.", phfr:"Il est tard, rentrons à la maison.", astuce:"Pas de « to » devant home : go home."},
+    {id:"clock-do-homework", en:"do homework", fr:"faire ses devoirs", e:null, alt:["do my homework", "do your homework", "do his homework", "do her homework"], ph:"I do homework with Rook.", phfr:"Je fais mes devoirs avec Rook.", astuce:"homework n’a jamais de -s."},
     {id:"clock-tidy", en:"tidy", fr:"ranger", e:null, alt:["tidy up"], ph:"I tidy my cabin on Sundays.", phfr:"Je range ma cabine le dimanche.", astuce:""},
     {id:"clock-feed", en:"feed", fr:"nourrir", e:null, alt:[], ph:"We feed the ship's cat.", phfr:"Nous nourrissons le chat du bateau.", astuce:"De la même famille que food, la nourriture."},
     {id:"clock-go-to-bed", en:"go to bed", fr:"aller se coucher", e:null, alt:[], ph:"I go to bed at nine.", phfr:"Je vais me coucher à neuf heures.", astuce:""},
     {id:"clock-relax", en:"relax", fr:"se détendre", e:null, alt:[], ph:"I relax in the evening.", phfr:"Je me détends le soir.", astuce:""},
     {id:"clock-start", en:"start", fr:"commencer", e:null, alt:["begin"], ph:"Lessons start at eight.", phfr:"Les cours commencent à huit heures.", astuce:""},
-    {id:"clock-finish", en:"finish", fr:"finir", e:null, alt:[], ph:"We finish at four.", phfr:"Nous finissons à quatre heures.", astuce:""},
+    {id:"clock-finish", en:"finish", fr:"finir", e:null, alt:["end"], ph:"We finish at four.", phfr:"Nous finissons à quatre heures.", astuce:""},
     {id:"clock-early", en:"early", fr:"tôt", e:null, alt:[], ph:"Puffins get up early.", phfr:"Les macareux se lèvent tôt.", astuce:""},
     {id:"clock-late", en:"late", fr:"tard, en retard", e:null, alt:[], ph:"Hurry up, we are late!", phfr:"Dépêche-toi, nous sommes en retard !", astuce:"I’m late = je suis en retard."}
    ]
@@ -42,9 +42,9 @@ ILES.push({
    id:"clock-2",
    nom:"Dans la maison",
    mots:[
-    {id:"clock-house", en:"house", fr:"maison", e:"🏠", alt:[], ph:"Felix has got a tall house.", phfr:"Felix a une maison haute.", astuce:""},
+    {id:"clock-house", en:"house", fr:"maison", e:"🏠", alt:["home"], ph:"Felix has got a tall house.", phfr:"Felix a une maison haute.", astuce:""},
     {id:"clock-room", en:"room", fr:"pièce (de la maison)", e:null, alt:[], ph:"There is a clock in every room.", phfr:"Il y a une horloge dans chaque pièce.", astuce:""},
-    {id:"clock-bedroom", en:"bedroom", fr:"chambre", e:null, alt:[], ph:"My bedroom is very small.", phfr:"Ma chambre est très petite.", astuce:"bed + room : la pièce du lit."},
+    {id:"clock-bedroom", en:"bedroom", fr:"chambre", e:null, alt:["room"], ph:"My bedroom is very small.", phfr:"Ma chambre est très petite.", astuce:"bed + room : la pièce du lit."},
     {id:"clock-bathroom", en:"bathroom", fr:"salle de bains", e:null, alt:[], ph:"Who is in the bathroom?", phfr:"Qui est dans la salle de bains ?", astuce:"bath + room : la pièce du bain."},
     {id:"clock-kitchen", en:"kitchen", fr:"cuisine (pièce)", e:null, alt:[], ph:"There is cake in the kitchen.", phfr:"Il y a du gâteau dans la cuisine.", astuce:"Attention : chicken = poulet, kitchen = cuisine !"},
     {id:"clock-living-room", en:"living room", fr:"salon", e:null, alt:["sitting room", "lounge"], ph:"We play in the living room.", phfr:"Nous jouons dans le salon.", astuce:""},
@@ -52,11 +52,11 @@ ILES.push({
     {id:"clock-door", en:"door", fr:"porte", e:"🚪", alt:[], ph:"Close the door, please.", phfr:"Ferme la porte, s’il te plaît.", astuce:"Rime avec « four »."},
     {id:"clock-window", en:"window", fr:"fenêtre", e:"🪟", alt:[], ph:"I can see the sea from my window.", phfr:"Je vois la mer depuis ma fenêtre.", astuce:"On y voit « wind », le vent."},
     {id:"clock-bed", en:"bed", fr:"lit", e:"🛏️", alt:[], ph:"There is a crab in my bed!", phfr:"Il y a un crabe dans mon lit !", astuce:"Ne confonds pas avec « bad » (mauvais)."},
-    {id:"clock-stairs", en:"stairs", fr:"escalier", e:null, alt:[], ph:"The stairs are very old.", phfr:"L’escalier est très vieux.", astuce:"Au pluriel : on compte toutes les marches."},
+    {id:"clock-stairs", en:"stairs", fr:"escalier", e:null, alt:["staircase"], ph:"The stairs are very old.", phfr:"L’escalier est très vieux.", astuce:"Au pluriel : on compte toutes les marches."},
     {id:"clock-wall", en:"wall", fr:"mur", e:null, alt:[], ph:"Odette walks through the wall.", phfr:"Odette passe à travers le mur.", astuce:""},
     {id:"clock-roof", en:"roof", fr:"toit", e:null, alt:[], ph:"A seagull lives on the roof.", phfr:"Une mouette vit sur le toit.", astuce:""},
-    {id:"clock-fridge", en:"fridge", fr:"réfrigérateur", e:null, alt:[], ph:"The milk is in the fridge.", phfr:"Le lait est dans le réfrigérateur.", astuce:"Presque comme « frigo »."},
-    {id:"clock-cupboard", en:"cupboard", fr:"placard", e:null, alt:[], ph:"The plates are in the cupboard.", phfr:"Les assiettes sont dans le placard.", astuce:"Le P est muet : « keu-beud »."},
+    {id:"clock-fridge", en:"fridge", fr:"réfrigérateur", e:null, alt:["refrigerator"], ph:"The milk is in the fridge.", phfr:"Le lait est dans le réfrigérateur.", astuce:"Presque comme « frigo »."},
+    {id:"clock-cupboard", en:"cupboard", fr:"placard", e:null, alt:["closet"], ph:"The plates are in the cupboard.", phfr:"Les assiettes sont dans le placard.", astuce:"Le P est muet : « keu-beud »."},
     {id:"clock-mirror", en:"mirror", fr:"miroir", e:"🪞", alt:[], ph:"Pip loves his mirror.", phfr:"Pip adore son miroir.", astuce:""}
    ]
   },
@@ -70,9 +70,9 @@ ILES.push({
     {id:"clock-hour", en:"hour", fr:"heure (60 minutes)", e:null, alt:[], ph:"The film is one hour long.", phfr:"Le film dure une heure.", astuce:"Le H est muet : on dit « an hour »."},
     {id:"clock-minute", en:"minute", fr:"minute", e:null, alt:[], ph:"Wait a minute!", phfr:"Attends une minute !", astuce:"Se prononce « mi-nit »."},
     {id:"clock-oclock", en:"o'clock", fr:"heure pile", e:null, alt:["oclock"], ph:"It is five o'clock.", phfr:"Il est cinq heures pile.", astuce:"Seulement pour une heure juste : five o’clock."},
-    {id:"clock-half-past", en:"half past", fr:"et demie", e:null, alt:[], ph:"It is half past six.", phfr:"Il est six heures et demie.", astuce:"Avant l’heure ! half past six = 6 h 30."},
-    {id:"clock-quarter-past", en:"quarter past", fr:"et quart", e:null, alt:[], ph:"It is quarter past two.", phfr:"Il est deux heures et quart.", astuce:"past = après : un quart d’heure après deux heures."},
-    {id:"clock-quarter-to", en:"quarter to", fr:"moins le quart", e:null, alt:[], ph:"It is quarter to nine.", phfr:"Il est neuf heures moins le quart.", astuce:"to = vers : un quart d’heure avant neuf heures."},
+    {id:"clock-half-past", en:"half past", fr:"et demie", e:null, alt:[], ph:"It is half past six.", phfr:"Il est six heures et demie.", astuce:"Se place devant le nombre : half past six = 6 h 30."},
+    {id:"clock-quarter-past", en:"quarter past", fr:"et quart", e:null, alt:["a quarter past"], ph:"It is quarter past two.", phfr:"Il est deux heures et quart.", astuce:"past = après : un quart d’heure après deux heures."},
+    {id:"clock-quarter-to", en:"quarter to", fr:"moins le quart", e:null, alt:["a quarter to"], ph:"It is quarter to nine.", phfr:"Il est neuf heures moins le quart.", astuce:"to = vers : un quart d’heure avant neuf heures."},
     {id:"clock-morning", en:"morning", fr:"matin", e:null, alt:[], ph:"Juno plays the drums in the morning.", phfr:"Juno joue de la batterie le matin.", astuce:"in the morning = le matin."},
     {id:"clock-afternoon", en:"afternoon", fr:"après-midi", e:null, alt:[], ph:"We swim in the afternoon.", phfr:"Nous nageons l’après-midi.", astuce:"after = après, noon = midi. Logique !"},
     {id:"clock-evening", en:"evening", fr:"soir", e:null, alt:[], ph:"I read in the evening.", phfr:"Je lis le soir.", astuce:""},
@@ -86,21 +86,21 @@ ILES.push({
    id:"clock-4",
    nom:"Loisirs et sports",
    mots:[
-    {id:"clock-hobby", en:"hobby", fr:"passe-temps", e:null, alt:[], ph:"My hobby is fishing.", phfr:"Mon passe-temps, c’est la pêche.", astuce:"Au pluriel : hobbies."},
+    {id:"clock-hobby", en:"hobby", fr:"passe-temps", e:null, alt:["pastime"], ph:"My hobby is fishing.", phfr:"Mon passe-temps, c’est la pêche.", astuce:"Au pluriel : hobbies."},
     {id:"clock-game", en:"game", fr:"jeu", e:null, alt:[], ph:"This game is very easy.", phfr:"Ce jeu est très facile.", astuce:""},
     {id:"clock-team", en:"team", fr:"équipe", e:null, alt:[], ph:"Our team has got an octopus!", phfr:"Notre équipe a une pieuvre !", astuce:""},
     {id:"clock-win", en:"win", fr:"gagner", e:null, alt:[], ph:"I always win at cards.", phfr:"Je gagne toujours aux cartes.", astuce:""},
-    {id:"clock-football", en:"football", fr:"football", e:"⚽", alt:[], ph:"Juno plays football with eight legs.", phfr:"Juno joue au football avec huit jambes.", astuce:"play football : sans « the » ni « at »."},
+    {id:"clock-football", en:"football", fr:"football", e:"⚽", alt:["soccer"], ph:"Juno plays football in eight red boots.", phfr:"Juno joue au football avec huit chaussures rouges.", astuce:"play football : sans « the » ni « at »."},
     {id:"clock-swimming", en:"swimming", fr:"natation", e:"🏊", alt:[], ph:"Pip goes swimming every morning.", phfr:"Pip va nager tous les matins.", astuce:"Deux M : swim, swimming."},
     {id:"clock-horse-riding", en:"horse riding", fr:"équitation", e:"🏇", alt:["riding"], ph:"Horse riding is great fun.", phfr:"L’équitation, c’est très amusant.", astuce:""},
-    {id:"clock-cycling", en:"cycling", fr:"cyclisme", e:"🚴", alt:[], ph:"We go cycling in the hills.", phfr:"Nous faisons du vélo dans les collines.", astuce:""},
+    {id:"clock-cycling", en:"cycling", fr:"cyclisme", e:"🚴", alt:["biking"], ph:"We go cycling in the hills.", phfr:"Nous faisons du vélo dans les collines.", astuce:""},
     {id:"clock-skateboarding", en:"skateboarding", fr:"skate (activité)", e:"🛹", alt:[], ph:"Tess loves skateboarding on the ship.", phfr:"Tess adore faire du skate sur le bateau.", astuce:""},
     {id:"clock-chess", en:"chess", fr:"échecs (jeu)", e:"♟️", alt:[], ph:"Moss is very good at chess.", phfr:"Moss est très fort aux échecs.", astuce:""},
     {id:"clock-video-game", en:"video game", fr:"jeu vidéo", e:"🎮", alt:[], ph:"I've got a new video game.", phfr:"J’ai un nouveau jeu vidéo.", astuce:""},
-    {id:"clock-drums", en:"drums", fr:"batterie (musique)", e:"🥁", alt:[], ph:"Juno's drums are very loud.", phfr:"La batterie de Juno est très bruyante.", astuce:"play THE drums : avec « the » pour un instrument."},
+    {id:"clock-drums", en:"drums", fr:"batterie (musique)", e:"🥁", alt:["drum kit"], ph:"Juno's drums are very loud.", phfr:"La batterie de Juno est très bruyante.", astuce:"play THE drums : avec « the » pour un instrument."},
     {id:"clock-reading", en:"reading", fr:"lecture", e:null, alt:[], ph:"Rook loves reading in his cabin.", phfr:"Rook adore lire dans sa cabine.", astuce:""},
     {id:"clock-drawing", en:"drawing", fr:"dessin (activité)", e:null, alt:[], ph:"My favourite hobby is drawing.", phfr:"Mon passe-temps préféré, c’est le dessin.", astuce:""},
-    {id:"clock-dancing", en:"dancing", fr:"danse", e:"💃", alt:[], ph:"Dancing is difficult for a tortoise.", phfr:"La danse, c’est difficile pour une tortue.", astuce:""},
+    {id:"clock-dancing", en:"dancing", fr:"danse", e:"💃", alt:["dance"], ph:"Dancing is difficult for a turtle.", phfr:"La danse, c’est difficile pour une tortue.", astuce:""},
     {id:"clock-singing", en:"singing", fr:"chant", e:null, alt:[], ph:"Singing makes me happy.", phfr:"Chanter me rend heureuse.", astuce:""}
    ]
   }
@@ -117,21 +117,21 @@ ILES.push({
      {en:"Juno goes to bed late.", fr:"Juno se couche tard."},
      {en:"Bolt has a shower on Sundays.", fr:"Bolt prend une douche le dimanche."}
     ],
-    piege:"Un seul -s dans la phrase : soit sur le nom (the cats sleep), soit sur le verbe (the cat sleeps)."
+    piege:"Le -s du verbe dépend du sujet. Sujet pluriel, pas de -s au verbe : the cats sleep. Sujet he, she ou it, un -s au verbe : the cat sleeps."
    },
    trous:[
     {q:"Pip ___ up at six.", r:"gets", faux:["get", "getting"], fr:"Pip se lève à six heures.", pourquoi:"Pip = he, donc le verbe prend un -s : he gets up.", n:1},
     {q:"I ___ to school by boat.", r:"go", faux:["goes", "going"], fr:"Je vais à l’école en bateau.", pourquoi:"Avec I, le verbe ne change pas : I go.", n:1},
     {q:"Bolt ___ a lot.", r:"sleeps", faux:["sleep", "sleeping"], fr:"Bolt dort beaucoup.", pourquoi:"Bolt = he : on ajoute un -s, he sleeps.", n:1},
     {q:"We ___ in a small house.", r:"live", faux:["lives", "living"], fr:"Nous habitons dans une petite maison.", pourquoi:"Avec we, pas de -s : we live.", n:1},
-    {q:"Felix ___ old clocks.", r:"repairs", faux:["repair", "repairing"], fr:"Felix répare de vieilles horloges.", pourquoi:"Felix = he, donc repairs avec un -s.", n:1},
+    {q:"Felix ___ old clocks.", r:"repairs", aussi:["mends", "fixes"], faux:["repair", "repairing"], fr:"Felix répare de vieilles horloges.", pourquoi:"Felix = he, donc repairs avec un -s.", n:1},
     {q:"They ___ football.", r:"play", faux:["plays", "playing"], fr:"Ils jouent au football.", pourquoi:"Avec they, le verbe ne prend pas de -s : they play.", n:1},
     {q:"She ___ her homework in bed.", r:"does", faux:["do", "dos"], fr:"Elle fait ses devoirs au lit.", pourquoi:"Avec she, do devient does, avec -es.", n:2},
     {q:"Tess ___ to bed late.", r:"goes", faux:["go", "gos"], fr:"Tess va se coucher tard.", pourquoi:"Avec she, go devient goes, avec -es.", n:2},
-    {q:"My cat ___ fish for breakfast.", r:"has", faux:["have", "haves"], fr:"Mon chat prend du poisson au petit déjeuner.", pourquoi:"have est irrégulier : avec it, he ou she, on dit has.", n:2},
-    {q:"Moss ___ his shell on Sundays.", r:"washes", faux:["wash", "washs"], fr:"Moss lave sa carapace le dimanche.", pourquoi:"Après -sh, on ajoute -es pour pouvoir le prononcer : washes.", n:2},
+    {q:"My cat ___ fish for breakfast.", r:"has", aussi:["eats"], faux:["have", "haves"], fr:"Mon chat prend du poisson au petit déjeuner.", pourquoi:"have est irrégulier : avec it, he ou she, on dit has.", n:2},
+    {q:"Moss ___ his shell on Sundays.", r:"washes", aussi:["cleans"], faux:["wash", "washs"], fr:"Moss lave sa carapace le dimanche.", pourquoi:"Après -sh, on ajoute -es pour pouvoir le prononcer : washes.", n:2},
     {q:"Juno ___ the drums at midnight.", r:"plays", faux:["play", "plaies"], fr:"Juno joue de la batterie à minuit.", pourquoi:"play finit par voyelle + y : on ajoute juste -s, plays.", n:2},
-    {q:"My sisters ___ breakfast in the garden.", r:"have", faux:["has", "haves"], fr:"Mes sœurs prennent leur petit déjeuner dans le jardin.", pourquoi:"My sisters = they : have ne change pas.", n:2},
+    {q:"My sisters ___ breakfast in the garden.", r:"have", aussi:["eat"], faux:["has", "haves"], fr:"Mes sœurs prennent leur petit déjeuner dans le jardin.", pourquoi:"My sisters = they : have ne change pas.", n:2},
     {q:"Rook ___ maps every evening.", r:"studies", faux:["studys", "study"], fr:"Rook étudie des cartes tous les soirs.", pourquoi:"study finit par consonne + y : le y devient -ies, studies.", n:3},
     {q:"The seagull ___ over the roof.", r:"flies", faux:["flys", "fly"], fr:"La mouette vole au-dessus du toit.", pourquoi:"fly finit par consonne + y : le y devient -ies, flies.", n:3},
     {q:"Moss and Bolt ___ tea every day.", r:"drink", faux:["drinks", "drinking"], fr:"Moss et Bolt boivent du thé tous les jours.", pourquoi:"Moss and Bolt = they (ils sont deux) : pas de -s au verbe.", n:3},
@@ -213,16 +213,16 @@ ILES.push({
     {q:"We ___ play chess, but not every day.", r:"sometimes", faux:["always", "never"], fr:"Nous jouons parfois aux échecs, mais pas tous les jours.", pourquoi:"Parfois se dit sometimes.", n:1},
     {q:"Felix is ___ late. He has got ten watches!", r:"never", faux:["always", "often"], fr:"Felix n’est jamais en retard. Il a dix montres !", pourquoi:"« N’est jamais » se dit is never.", n:1},
     {q:"Pip ___ talks to his mirror.", r:"often", faux:["never", "always"], fr:"Pip parle souvent à son miroir.", pourquoi:"Souvent se dit often.", n:1},
-    {q:"I ___ go to bed at nine.", r:"usually", faux:["never", "sometimes"], fr:"D’habitude, je me couche à neuf heures.", pourquoi:"D’habitude se dit usually.", n:1},
+    {q:"I ___ go to bed at nine.", r:"usually", aussi:["normally", "generally"], faux:["never", "sometimes"], fr:"D’habitude, je me couche à neuf heures.", pourquoi:"D’habitude se dit usually.", n:1},
     {q:"Tess ___ her homework.", r:"always does", faux:["does always", "always do"], fr:"Tess fait toujours ses devoirs.", pourquoi:"L’adverbe se place devant le verbe, et does garde sa forme : always does.", n:2},
     {q:"Moss ___ tired.", r:"is often", faux:["often", "does often"], fr:"Moss est souvent fatigué.", pourquoi:"Il faut le verbe be pour dire « est », et l’adverbe se place après lui.", n:2},
     {q:"I ___ football.", r:"never play", faux:["play never", "don't never play"], fr:"Je ne joue jamais au football.", pourquoi:"never se place devant le verbe et suffit tout seul pour dire non.", n:2},
     {q:"They ___ at home.", r:"are usually", faux:["usually", "do usually"], fr:"D’habitude, ils sont à la maison.", pourquoi:"Avec le verbe be, l’adverbe vient juste après : are usually.", n:2},
     {q:"He ___ up at midnight.", r:"sometimes wakes", faux:["wakes sometimes", "sometimes wake"], fr:"Il se réveille parfois à minuit.", pourquoi:"L’adverbe va devant le verbe, qui garde son -s avec he.", n:2},
     {q:"My cat ___ hungry.", r:"is always", faux:["always has", "always"], fr:"Mon chat a toujours faim.", pourquoi:"« Avoir faim » se dit be hungry, et always se place après is.", n:2},
-    {q:"Bolt never ___ a shower in winter.", r:"has", faux:["have", "doesn't have"], fr:"Bolt ne prend jamais de douche en hiver.", pourquoi:"Avec never, le verbe garde son -s : he never has. Pas besoin de doesn’t.", n:3},
+    {q:"Bolt never ___ a shower in winter.", r:"has", aussi:["takes"], faux:["have", "doesn't have"], fr:"Bolt ne prend jamais de douche en hiver.", pourquoi:"Avec never, le verbe garde son -s : he never has. Pas besoin de doesn’t.", n:3},
     {q:"“How ___ do you go swimming?” “Every day!”", r:"often", faux:["many", "always"], fr:"– Tous les combien vas-tu nager ? – Tous les jours !", pourquoi:"Pour demander la fréquence, on dit How often.", n:3},
-    {q:"I brush my teeth twice ___ day.", r:"a", faux:["by", "the"], fr:"Je me brosse les dents deux fois par jour.", pourquoi:"« Par jour » se dit a day : twice a day, deux fois par jour.", n:3},
+    {q:"I brush my teeth twice ___ day.", r:"a", aussi:["per"], faux:["by", "the"], fr:"Je me brosse les dents deux fois par jour.", pourquoi:"« Par jour » se dit a day : twice a day, deux fois par jour.", n:3},
     {q:"Does Juno ___ breakfast?", r:"always have", faux:["always has", "have always"], fr:"Est-ce que Juno prend toujours un petit déjeuner ?", pourquoi:"Après does, le verbe reste simple (have), et always se place devant lui.", n:3}
    ],
    ordres:[
@@ -234,7 +234,7 @@ ILES.push({
     {en:"Do you always wake up early?", fr:"Est-ce que tu te réveilles toujours tôt ?", n:2},
     {en:"How often do you play chess?", fr:"Tous les combien joues-tu aux échecs ?", n:2},
     {en:"The kitchen is always very clean.", fr:"La cuisine est toujours très propre.", n:2},
-    {en:"My parrot always wants to play video games.", fr:"Mon perroquet veut toujours jouer aux jeux vidéo.", n:3},
+    {en:"My parrot always sleeps in the big kitchen cupboard.", fr:"Mon perroquet dort toujours dans le grand placard de la cuisine.", n:3},
     {en:"How often does Juno break her drums?", fr:"Tous les combien Juno casse-t-elle sa batterie ?", n:3}
    ]
   }
@@ -406,7 +406,7 @@ ILES.push({
    {en:"Silence! It is quiet o'clock!", fr:"Silence ! Il est l’heure pile du calme !"},
    {en:"I never sleep. I never eat. I never laugh. Ha… oops.", fr:"Je ne dors jamais. Je ne mange jamais. Je ne ris jamais. Ha… oups."},
    {en:"Stop! You are not in my timetable!", fr:"Stop ! Vous n’êtes pas dans mon emploi du temps !"},
-   {en:"Where is my mute button? WHERE IS IT?", fr:"Où est mon bouton muet ? OÙ EST-IL ?"}
+   {en:"Where is my mute button? WHERE IS IT?", fr:"Où est mon bouton « silence » ? OÙ EST-IL ?"}
   ]
  },
  recrue:{

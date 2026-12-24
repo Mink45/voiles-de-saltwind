@@ -27,7 +27,7 @@ ILES.push({
     {id:"citadel-tired", en:"tired", fr:"fatigué", e:null, alt:[], ph:"I'm too tired to dance.", phfr:"Je suis trop fatiguée pour danser.", astuce:""},
     {id:"citadel-bored", en:"bored", fr:"qui s’ennuie", e:null, alt:[], ph:"Nana was bored at home.", phfr:"Nana s’ennuyait à la maison.", astuce:"I’m bored = je m’ennuie. Mais « I’m boring » = je suis ennuyeuse !"},
     {id:"citadel-surprised", en:"surprised", fr:"surpris", e:"😮", alt:[], ph:"The shark was surprised.", phfr:"Le requin était surpris.", astuce:""},
-    {id:"citadel-excited", en:"excited", fr:"enthousiaste, impatient", e:null, alt:[], ph:"I'm excited about the party!", phfr:"J’ai trop hâte d’être à la fête !", astuce:""},
+    {id:"citadel-excited", en:"excited", fr:"enthousiaste, qui a hâte", e:null, alt:[], ph:"I'm excited about the party!", phfr:"J’ai trop hâte d’être à la fête !", astuce:""},
     {id:"citadel-worried", en:"worried", fr:"inquiet, inquiète", e:null, alt:[], ph:"Don't be worried, we have a plan.", phfr:"Ne sois pas inquiète, nous avons un plan.", astuce:"Don’t worry! = Ne t’en fais pas !"},
     {id:"citadel-proud", en:"proud", fr:"fier, fière", e:null, alt:[], ph:"I'm proud of my team.", phfr:"Je suis fière de mon équipe.", astuce:"proud OF : fière DE."},
     {id:"citadel-lonely", en:"lonely", fr:"seul (et triste)", e:null, alt:[], ph:"The Admiral was very lonely.", phfr:"L’Amiral se sentait très seul.", astuce:"alone = seul ; lonely = qui souffre d’être seul."},
@@ -35,7 +35,7 @@ ILES.push({
     {id:"citadel-laugh", en:"laugh", fr:"rire", e:"😂", alt:[], ph:"Your jokes make me laugh.", phfr:"Tes blagues me font rire.", astuce:"Le GH se prononce F : « laaf »."},
     {id:"citadel-cry", en:"cry", fr:"pleurer", e:"😭", alt:[], ph:"Please don't cry.", phfr:"S’il te plaît, ne pleure pas.", astuce:"Au passé : cried."},
     {id:"citadel-smile", en:"smile", fr:"sourire", e:null, alt:[], ph:"You have a lovely smile.", phfr:"Tu as un beau sourire.", astuce:"Le même mot pour le verbe et le nom."},
-    {id:"citadel-hug", en:"hug", fr:"câlin, étreinte", e:"🤗", alt:[], ph:"Moss gives me a big hug.", phfr:"Moss me fait un gros câlin.", astuce:""}
+    {id:"citadel-hug", en:"hug", fr:"câlin, étreinte", e:"🤗", alt:["cuddle"], ph:"Moss gives me a big hug.", phfr:"Moss me fait un gros câlin.", astuce:""}
    ]
   },
   {
@@ -44,10 +44,10 @@ ILES.push({
    mots:[
     {id:"citadel-travel", en:"travel", fr:"voyager", e:null, alt:[], ph:"I want to travel by boat.", phfr:"Je veux voyager en bateau.", astuce:"Faux ami : ce n’est pas « travailler » !"},
     {id:"citadel-holiday", en:"holiday", fr:"vacances", e:null, alt:["holidays", "vacation"], ph:"We are on holiday!", phfr:"Nous sommes en vacances !", astuce:"En anglais américain : vacation."},
-    {id:"citadel-trip", en:"trip", fr:"excursion, petit voyage", e:null, alt:[], ph:"We had a trip to London.", phfr:"Nous avons fait un petit voyage à Londres.", astuce:""},
+    {id:"citadel-trip", en:"trip", fr:"excursion, petit voyage", e:null, alt:["excursion"], ph:"We went on a trip to London.", phfr:"Nous avons fait un petit voyage à Londres.", astuce:""},
     {id:"citadel-world", en:"world", fr:"monde", e:"🌍", alt:[], ph:"Pip knows the whole world.", phfr:"Pip connaît le monde entier.", astuce:""},
     {id:"citadel-suitcase", en:"suitcase", fr:"valise", e:"🧳", alt:["case"], ph:"My suitcase is full of socks.", phfr:"Ma valise est pleine de chaussettes.", astuce:""},
-    {id:"citadel-passport", en:"passport", fr:"passeport", e:null, alt:[], ph:"Has a tortoise got a passport?", phfr:"Une tortue a-t-elle un passeport ?", astuce:"Presque comme en français, mais sans E."},
+    {id:"citadel-passport", en:"passport", fr:"passeport", e:null, alt:[], ph:"Has a turtle got a passport?", phfr:"Une tortue a-t-elle un passeport ?", astuce:"Presque comme en français, mais sans E."},
     {id:"citadel-airport", en:"airport", fr:"aéroport", e:null, alt:[], ph:"The airport is very big.", phfr:"L’aéroport est très grand.", astuce:"air + port : le port de l’air."},
     {id:"citadel-hotel", en:"hotel", fr:"hôtel", e:"🏨", alt:[], ph:"Our hotel is near the sea.", phfr:"Notre hôtel est près de la mer.", astuce:"On souffle le H, et on appuie sur la fin : ho-TEL."},
     {id:"citadel-tent", en:"tent", fr:"tente", e:"⛺", alt:[], ph:"There is a goat in our tent!", phfr:"Il y a une chèvre dans notre tente !", astuce:""},
@@ -68,7 +68,7 @@ ILES.push({
     {id:"citadel-but", en:"but", fr:"mais", e:null, alt:[], ph:"He is small but strong.", phfr:"Il est petit mais fort.", astuce:"Rien à voir avec un but au football (a goal) !"},
     {id:"citadel-or", en:"or", fr:"ou", e:null, alt:[], ph:"Is it a boy or a girl?", phfr:"C’est un garçon ou une fille ?", astuce:""},
     {id:"citadel-because", en:"because", fr:"parce que", e:null, alt:[], ph:"I'm wet because it's raining.", phfr:"Je suis mouillée parce qu’il pleut.", astuce:"C’est la réponse à Why."},
-    {id:"citadel-so", en:"so", fr:"donc, alors", e:null, alt:[], ph:"I was tired, so I went to bed.", phfr:"J’étais fatiguée, alors je suis allée au lit.", astuce:""},
+    {id:"citadel-so", en:"so", fr:"donc, alors", e:null, alt:[], ph:"I was tired, so I went to bed.", phfr:"J’étais fatiguée, donc je suis allée au lit.", astuce:""},
     {id:"citadel-then", en:"then", fr:"puis, ensuite", e:null, alt:[], ph:"We ate, then we danced.", phfr:"Nous avons mangé, puis nous avons dansé.", astuce:""},
     {id:"citadel-first", en:"first", fr:"d’abord, premier", e:null, alt:[], ph:"First, open the box.", phfr:"D’abord, ouvre la boîte.", astuce:""},
     {id:"citadel-finally", en:"finally", fr:"enfin, finalement", e:null, alt:["at last"], ph:"We finally found the key.", phfr:"Nous avons enfin trouvé la clé.", astuce:""},
@@ -76,7 +76,7 @@ ILES.push({
     {id:"citadel-without", en:"without", fr:"sans", e:null, alt:[], ph:"Tea without milk, please.", phfr:"Un thé sans lait, s’il vous plaît.", astuce:"with + out : l’inverse de with."},
     {id:"citadel-before", en:"before", fr:"avant", e:null, alt:[], ph:"Wash your hands before dinner.", phfr:"Lave-toi les mains avant le dîner.", astuce:""},
     {id:"citadel-after", en:"after", fr:"après", e:null, alt:[], ph:"We play after school.", phfr:"Nous jouons après l’école.", astuce:""},
-    {id:"citadel-too", en:"too", fr:"aussi", e:null, alt:[], ph:"I like chocolate too.", phfr:"Moi aussi, j’aime le chocolat.", astuce:"Se place à la fin. Devant un adjectif, too = trop : too big."},
+    {id:"citadel-too", en:"too", fr:"aussi", e:null, alt:["also", "as well"], ph:"I like chocolate too.", phfr:"Moi aussi, j’aime le chocolat.", astuce:"Se place à la fin. Devant un adjectif, too = trop : too big."},
     {id:"citadel-maybe", en:"maybe", fr:"peut-être", e:null, alt:["perhaps"], ph:"Maybe the ghost is hungry.", phfr:"Le fantôme a peut-être faim.", astuce:""},
     {id:"citadel-again", en:"again", fr:"encore (une fois)", e:null, alt:[], ph:"Say it again, please.", phfr:"Redis-le, s’il te plaît.", astuce:""},
     {id:"citadel-yesterday", en:"yesterday", fr:"hier", e:null, alt:[], ph:"Yesterday was Monday.", phfr:"Hier, c’était lundi.", astuce:"Ce mot annonce le passé !"}
@@ -93,11 +93,11 @@ ILES.push({
     {id:"citadel-flag", en:"flag", fr:"drapeau", e:"🏴‍☠️", alt:[], ph:"Our flag is on the tower.", phfr:"Notre drapeau est sur la tour.", astuce:""},
     {id:"citadel-anchor", en:"anchor", fr:"ancre", e:"⚓", alt:[], ph:"The anchor is very heavy.", phfr:"L’ancre est très lourde.", astuce:"Le CH se prononce K."},
     {id:"citadel-compass", en:"compass", fr:"boussole", e:"🧭", alt:[], ph:"My compass points north.", phfr:"Ma boussole indique le nord.", astuce:"Le compas de la trousse, c’est plutôt « a pair of compasses »."},
-    {id:"citadel-shell", en:"shell", fr:"coquillage", e:"🐚", alt:[], ph:"I can hear the sea in this shell.", phfr:"J’entends la mer dans ce coquillage.", astuce:"C’est aussi la carapace de Moss !"},
+    {id:"citadel-shell", en:"shell", fr:"coquillage", e:"🐚", alt:["seashell"], ph:"I can hear the sea in this shell.", phfr:"J’entends la mer dans ce coquillage.", astuce:"C’est aussi la carapace de Moss !"},
     {id:"citadel-bottle", en:"bottle", fr:"bouteille", e:null, alt:[], ph:"There is a message in the bottle.", phfr:"Il y a un message dans la bouteille.", astuce:""},
     {id:"citadel-voice", en:"voice", fr:"voix", e:null, alt:[], ph:"Your voice is very strong.", phfr:"Ta voix est très forte.", astuce:""},
     {id:"citadel-steal", en:"steal", fr:"voler (prendre)", e:null, alt:[], ph:"Don't steal my words!", phfr:"Ne vole pas mes mots !", astuce:"Au passé : stole. Voler dans le ciel, c’est « fly »."},
-    {id:"citadel-look-for", en:"look for", fr:"chercher", e:null, alt:[], ph:"We look for clues in the tower.", phfr:"Nous cherchons des indices dans la tour.", astuce:"look FOR = chercher ; look AT = regarder."},
+    {id:"citadel-look-for", en:"look for", fr:"chercher", e:null, alt:["search for"], ph:"We look for clues in the tower.", phfr:"Nous cherchons des indices dans la tour.", astuce:"look FOR = chercher ; look AT = regarder."},
     {id:"citadel-find", en:"find", fr:"trouver", e:null, alt:[], ph:"I can't find my left shoe.", phfr:"Je ne trouve pas ma chaussure gauche.", astuce:"Au passé : found."},
     {id:"citadel-save", en:"save", fr:"sauver", e:null, alt:["rescue"], ph:"We must save the prisoners.", phfr:"Nous devons sauver les prisonniers.", astuce:"Faux ami : « savoir » se dit know."},
     {id:"citadel-lose", en:"lose", fr:"perdre", e:null, alt:[], ph:"Don't lose the map!", phfr:"Ne perds pas la carte !", astuce:"Au passé : lost."},
@@ -209,7 +209,7 @@ ILES.push({
    },
    trous:[
     {q:"Look! The Admiral ___ smiling!", r:"is", faux:["are", "does"], fr:"Regarde ! L’Amiral sourit !", pourquoi:"smiling a besoin du verbe be ; l’Amiral = he, donc is.", n:1},
-    {q:"Nana ___ a cake every Sunday.", r:"makes", faux:["make", "making"], fr:"Nana fait un gâteau tous les dimanches.", pourquoi:"every Sunday annonce une habitude : présent simple, avec -s pour she.", n:1},
+    {q:"Nana ___ a cake every Sunday.", r:"makes", aussi:["bakes"], faux:["make", "making"], fr:"Nana fait un gâteau tous les dimanches.", pourquoi:"every Sunday annonce une habitude : présent simple, avec -s pour she.", n:1},
     {q:"We ___ a party yesterday.", r:"had", faux:["have", "has"], fr:"Nous avons fait une fête hier.", pourquoi:"yesterday annonce le passé : have devient had.", n:1},
     {q:"___ you like crumpets?", r:"Do", faux:["Are", "Does"], fr:"Tu aimes les crumpets ?", pourquoi:"Au présent, avec you et le verbe like, on commence par Do.", n:1},
     {q:"Moss ___ swim very well.", r:"can", faux:["cans", "is"], fr:"Moss sait très bien nager.", pourquoi:"can ne prend jamais de -s, même avec he.", n:1},
@@ -331,7 +331,7 @@ ILES.push({
      choix:[
       {en:"Moss danced without a crocodile.", ok:false, fr:"Moss a dansé sans crocodile.", pourquoi:"« without » veut dire « sans ». Avec se dit « with » : c’est beaucoup plus drôle !"},
       {en:"Moss danced with a crocodile!", ok:true, fr:"Moss a dansé avec un crocodile !"},
-      {en:"Moss dancing with a crocodile!", ok:false, fr:"", pourquoi:"Pour raconter, il faut le prétérit : danced."}
+      {en:"Moss dance with a crocodile!", ok:false, fr:"", pourquoi:"Pour raconter, il faut le prétérit : danced."}
      ]
     },
     {qui:"iris", en:"I love your stories! I want to be a pirate too!", fr:"J’adore tes histoires ! Moi aussi, je veux être pirate !"},

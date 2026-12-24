@@ -15,12 +15,12 @@ arrivee:[
 lots:[
  {id:"hello-1", nom:"Saluer et être poli", mots:[
   {id:"hello", en:"hello", fr:"bonjour (à toute heure)", e:null, alt:[], ph:"Hello, my name is Mia.", phfr:"Bonjour, je m’appelle Mia.", astuce:"Le h se souffle, comme sur une vitre pour faire de la buée."},
-  {id:"hi", en:"hi", fr:"salut (pour dire bonjour)", e:null, alt:[], ph:"Hi, Pip! How are you?", phfr:"Salut, Pip ! Comment vas-tu ?", astuce:"Plus décontracté que hello : parfait avec les amis."},
+  {id:"hi", en:"hi", fr:"salut (pour dire bonjour)", e:null, alt:["hello"], ph:"Hi, Pip! How are you?", phfr:"Salut, Pip ! Comment vas-tu ?", astuce:"Plus décontracté que hello : parfait avec les amis."},
   {id:"good-morning", en:"good morning", fr:"bonjour (le matin)", e:"🌅", alt:[], ph:"Good morning, Captain!", phfr:"Bonjour, capitaine !", astuce:"Morning = le matin. L’après-midi, on change de formule !"},
   {id:"good-afternoon", en:"good afternoon", fr:"bonjour (l’après-midi)", e:null, alt:[], ph:"Good afternoon, Olive!", phfr:"Bonjour, Olive !", astuce:"After = après, noon = midi : after-noon, après-midi !"},
   {id:"good-evening", en:"good evening", fr:"bonsoir", e:null, alt:[], ph:"Good evening, pirates!", phfr:"Bonsoir, les pirates !", astuce:"On le dit en arrivant le soir, pas en allant au lit."},
-  {id:"good-night", en:"good night", fr:"bonne nuit", e:"🛌", alt:[], ph:"Good night, little puffin.", phfr:"Bonne nuit, petit macareux.", astuce:"Seulement avant d’aller dormir. Pour dire bonsoir, c’est good evening."},
-  {id:"goodbye", en:"goodbye", fr:"au revoir", e:null, alt:["bye","good bye","bye bye"], ph:"Goodbye, Captain Muffle!", phfr:"Au revoir, capitaine Muffle !", astuce:"Version courte : bye !"},
+  {id:"good-night", en:"good night", fr:"bonne nuit", e:"🛌", alt:[], ph:"Good night, little puffin.", phfr:"Bonne nuit, petit macareux.", astuce:"Avant d’aller dormir, ou pour se quitter tard le soir. Pour dire bonsoir en arrivant, c’est good evening."},
+  {id:"goodbye", en:"goodbye", fr:"au revoir", e:null, alt:["bye", "good-bye", "bye-bye", "bye bye"], ph:"Goodbye, Captain Muffle!", phfr:"Au revoir, capitaine Muffle !", astuce:"Version courte : bye !"},
   {id:"see-you-soon", en:"see you soon", fr:"à bientôt", e:null, alt:[], ph:"Goodbye, Olive! See you soon!", phfr:"Au revoir, Olive ! À bientôt !", astuce:"Mot à mot : « te voir bientôt »."},
   {id:"please", en:"please", fr:"s’il te plaît", e:null, alt:[], ph:"A big fish, please!", phfr:"Un gros poisson, s’il te plaît !", astuce:"Sert aussi pour « s’il vous plaît » : un seul mot pour tout le monde."},
   {id:"thank-you", en:"thank you", fr:"merci", e:null, alt:["thanks"], ph:"Thank you, Pip!", phfr:"Merci, Pip !", astuce:"Pour th, mets la langue entre les dents (sans la mordre)."},
@@ -45,7 +45,7 @@ lots:[
   {id:"ten", en:"ten", fr:"dix", e:"10", alt:[], ph:"Ten fish, please!", phfr:"Dix poissons, s’il vous plaît !", astuce:""},
   {id:"eleven", en:"eleven", fr:"onze", e:"11", alt:[], ph:"I am eleven years old.", phfr:"J’ai onze ans.", astuce:"L’âge se dit avec be : I am eleven."},
   {id:"twelve", en:"twelve", fr:"douze", e:"12", alt:[], ph:"It is twelve o'clock.", phfr:"Il est douze heures.", astuce:""},
-  {id:"thirteen", en:"thirteen", fr:"treize", e:"13", alt:[], ph:"Tess is thirteen.", phfr:"Tess a treize ans.", astuce:"-teen = « -ze » en français. Un teenager a entre 13 et 19 ans."},
+  {id:"thirteen", en:"thirteen", fr:"treize", e:"13", alt:[], ph:"Tess is thirteen.", phfr:"Tess a treize ans.", astuce:"-teen vient de ten (dix) : 13, c’est 3 + 10. Un teenager a entre 13 et 19 ans."},
   {id:"fourteen", en:"fourteen", fr:"quatorze", e:"14", alt:[], ph:"The fourteen boats are in the port.", phfr:"Les quatorze bateaux sont au port.", astuce:"Four + teen, tout simplement."},
   {id:"fifteen", en:"fifteen", fr:"quinze", e:"15", alt:[], ph:"The fifteen bottles are in the boat.", phfr:"Les quinze bouteilles sont dans le bateau.", astuce:"Attention : fif-teen, et pas « fiveteen »."}
  ]},
@@ -208,7 +208,7 @@ dialogues:[
  {id:"hello-d1", titre:"Qui va là ?", qui:"olive", tours:[
   {qui:"olive", en:"Good morning! Welcome to Hello Harbour!", fr:"Bonjour ! Bienvenue à Hello Harbour !"},
   {consigne:"C’est le matin. Réponds poliment à son salut.", choix:[
-   {en:"Good night, Captain!", ok:false, fr:"Bonne nuit, capitaine !", pourquoi:"Good night se dit seulement avant d’aller dormir. Le matin, c’est good morning."},
+   {en:"Good night, Captain!", ok:false, fr:"Bonne nuit, capitaine !", pourquoi:"Good night se dit le soir, pour se quitter ou avant d’aller dormir. Le matin, c’est good morning."},
    {en:"Good morning, Captain!", ok:true, fr:"Bonjour, capitaine !"},
    {en:"Goodbye, Captain!", ok:false, fr:"Au revoir, capitaine !", pourquoi:"Goodbye sert à partir, et tu viens d’arriver !"}
   ]},

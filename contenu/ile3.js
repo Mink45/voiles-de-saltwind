@@ -15,16 +15,16 @@ arrivee:[
 lots:[
  {id:"bell-1", nom:"Dans la classe", mots:[
   {id:"pen", en:"pen", fr:"stylo", e:"🖊️", alt:[], ph:"My pen is blue.", phfr:"Mon stylo est bleu.", astuce:""},
-  {id:"pencil", en:"pencil", fr:"crayon à papier", e:"✏️", alt:[], ph:"Her pencil is very short.", phfr:"Son crayon est très court.", astuce:"Pas de y : un crayon, en anglais, c’est un crayon de cire !"},
+  {id:"pencil", en:"pencil", fr:"crayon à papier", e:"✏️", alt:[], ph:"Her pencil is very short.", phfr:"Son crayon est très court.", astuce:"Faux ami : en anglais, a crayon, c’est un crayon de cire !"},
   {id:"rubber", en:"rubber", fr:"gomme", e:null, alt:["eraser"], ph:"The rubber is in my hand.", phfr:"La gomme est dans ma main.", astuce:"Rubber en Angleterre, eraser en Amérique."},
   {id:"ruler", en:"ruler", fr:"règle", e:"📏", alt:[], ph:"This ruler is twenty centimetres long.", phfr:"Cette règle mesure vingt centimètres.", astuce:""},
   {id:"scissors", en:"scissors", fr:"ciseaux", e:"✂️", alt:[], ph:"The scissors are on the desk.", phfr:"Les ciseaux sont sur le bureau.", astuce:"Le c est muet : « sizeuz »."},
   {id:"glue", en:"glue", fr:"colle", e:null, alt:[], ph:"Oh no, glue in my beard!", phfr:"Oh non, de la colle dans ma barbe !", astuce:"Rime avec blue. Très utile pour une chanson sur la colle bleue."},
   {id:"book", en:"book", fr:"livre", e:"📖", alt:[], ph:"This is Bella's favourite book.", phfr:"C’est le livre préféré de Bella.", astuce:""},
-  {id:"exercise-book", en:"exercise book", fr:"cahier", e:"📓", alt:[], ph:"My exercise book is green.", phfr:"Mon cahier est vert.", astuce:"Mot à mot : un livre d’exercices."},
+  {id:"exercise-book", en:"exercise book", fr:"cahier", e:"📓", alt:["notebook"], ph:"My exercise book is green.", phfr:"Mon cahier est vert.", astuce:"Mot à mot : un livre d’exercices."},
   {id:"pencil-case", en:"pencil case", fr:"trousse", e:null, alt:[], ph:"A crab is in my pencil case!", phfr:"Un crabe est dans ma trousse !", astuce:"Mot à mot : une boîte à crayons."},
-  {id:"schoolbag", en:"schoolbag", fr:"cartable", e:"🎒", alt:["school bag"], ph:"Your schoolbag is very big.", phfr:"Ton cartable est très grand.", astuce:""},
-  {id:"desk", en:"desk", fr:"bureau (table)", e:null, alt:[], ph:"The teacher is behind her desk.", phfr:"La maîtresse est derrière son bureau.", astuce:""},
+  {id:"schoolbag", en:"schoolbag", fr:"cartable", e:"🎒", alt:["school bag", "satchel"], ph:"Your schoolbag is very big.", phfr:"Ton cartable est très grand.", astuce:""},
+  {id:"desk", en:"desk", fr:"bureau (meuble)", e:null, alt:[], ph:"The teacher is behind her desk.", phfr:"La maîtresse est derrière son bureau.", astuce:""},
   {id:"chair", en:"chair", fr:"chaise", e:"🪑", alt:[], ph:"The cat is under the chair.", phfr:"Le chat est sous la chaise.", astuce:"Faux ami : rien à voir avec la chair. On dit « tchèr »."},
   {id:"board", en:"board", fr:"tableau (de classe)", e:null, alt:["blackboard","whiteboard"], ph:"The board is white.", phfr:"Le tableau est blanc.", astuce:"Tableau noir = blackboard, tableau blanc = whiteboard."},
   {id:"computer", en:"computer", fr:"ordinateur", e:"💻", alt:[], ph:"Our computer is very old.", phfr:"Notre ordinateur est très vieux.", astuce:""},
@@ -38,7 +38,7 @@ lots:[
   {id:"geography", en:"geography", fr:"géographie", e:"🌍", alt:[], ph:"The map is for geography.", phfr:"La carte est pour la géographie.", astuce:""},
   {id:"art", en:"art", fr:"arts plastiques", e:"🎨", alt:[], ph:"Art is on Friday.", phfr:"Les arts plastiques, c’est le vendredi.", astuce:""},
   {id:"music", en:"music", fr:"musique", e:"🎵", alt:[], ph:"Juno loves music.", phfr:"Juno adore la musique.", astuce:""},
-  {id:"pe", en:"PE", fr:"EPS (sport à l’école)", e:null, alt:["P.E."], ph:"I have got my trainers for PE.", phfr:"J’ai mes baskets pour l’EPS.", astuce:"Deux lettres à épeler : « pi-i », pour Physical Education."},
+  {id:"pe", en:"PE", fr:"EPS (sport à l’école)", e:null, alt:["P.E.", "physical education"], ph:"I have got my trainers for PE.", phfr:"J’ai mes baskets pour l’EPS.", astuce:"Deux lettres à épeler : « pi-i », pour Physical Education."},
   {id:"homework", en:"homework", fr:"devoirs", e:null, alt:[], ph:"The dog has got my homework!", phfr:"Le chien a mes devoirs !", astuce:"Jamais de s : homework = le travail (work) de la maison (home)."},
   {id:"listen", en:"listen", fr:"écouter", e:null, alt:[], ph:"Listen to the bells!", phfr:"Écoute les cloches !", astuce:"Le t est muet. Et on dit listen TO something."},
   {id:"read", en:"read", fr:"lire", e:null, alt:[], ph:"Read page ten, please.", phfr:"Lis la page dix, s’il te plaît.", astuce:""},
@@ -46,7 +46,7 @@ lots:[
   {id:"open", en:"open", fr:"ouvrir", e:null, alt:[], ph:"Open your books, please.", phfr:"Ouvrez vos livres, s’il vous plaît.", astuce:""},
   {id:"close", en:"close", fr:"fermer", e:null, alt:["shut"], ph:"Close the door, Pip!", phfr:"Ferme la porte, Pip !", astuce:"Comme « clore ». On prononce « clôouz »."},
   {id:"sit-down", en:"sit down", fr:"s’asseoir", e:null, alt:[], ph:"Sit down on your chairs, please.", phfr:"Asseyez-vous sur vos chaises, s’il vous plaît.", astuce:"Down = vers le bas."},
-  {id:"stand-up", en:"stand up", fr:"se lever, se mettre debout", e:null, alt:[], ph:"Stand up, pirates!", phfr:"Levez-vous, les pirates !", astuce:"Up = vers le haut."},
+  {id:"stand-up", en:"stand up", fr:"se lever, se mettre debout", e:null, alt:["get up"], ph:"Stand up, pirates!", phfr:"Levez-vous, les pirates !", astuce:"Up = vers le haut."},
   {id:"repeat", en:"repeat", fr:"répéter", e:null, alt:[], ph:"Repeat this word after me.", phfr:"Répète ce mot après moi.", astuce:""}
  ]},
  {id:"bell-3", nom:"Les mois de l’année", mots:[
@@ -100,17 +100,17 @@ grammaire:[
    {q:"Bella has got one ___.", r:"ruler", faux:["rulers","rules"], fr:"Bella a une règle.", pourquoi:"One = un seul : pas de s au singulier.", n:1},
    {q:"Ten ___ are on the desk.", r:"books", faux:["book","bookes"], fr:"Dix livres sont sur le bureau.", pourquoi:"Dix livres, c’est un pluriel : book + s.", n:1},
    {q:"A week has got seven ___.", r:"days", faux:["day","daies"], fr:"Une semaine a sept jours.", pourquoi:"Devant le y, il y a une voyelle (a) : on ajoute simplement -s, days.", n:1},
-   {q:"The ___ are noisy today.", r:"pupils", faux:["pupil","pupiles"], fr:"Les élèves sont bruyants aujourd’hui.", pourquoi:"Les élèves sont plusieurs : pupil + s.", n:1},
+   {q:"The ___ are noisy today.", r:"pupils", aussi:["students"], faux:["pupil","pupiles"], fr:"Les élèves sont bruyants aujourd’hui.", pourquoi:"Les élèves sont plusieurs : pupil + s.", n:1},
    {q:"Tess has got two ___.", r:"boxes", faux:["boxs","box"], fr:"Tess a deux boîtes.", pourquoi:"Après un x, on ajoute -es : boxes.", n:2},
    {q:"The two ___ are asleep.", r:"babies", faux:["babys","baby"], fr:"Les deux bébés dorment.", pourquoi:"Consonne + y : le y devient -ies, donc babies.", n:2},
    {q:"The school has got four ___.", r:"classes", faux:["class","classs"], fr:"L’école a quatre classes.", pourquoi:"Class finit déjà par s : on ajoute -es, classes.", n:2},
    {q:"Bella has got a lot of ___.", r:"stories", faux:["storys","story"], fr:"Bella a beaucoup d’histoires.", pourquoi:"Consonne + y : story devient stories.", n:2},
-   {q:"The ___ are at school.", r:"children", faux:["childs","childrens"], fr:"Les enfants sont à l’école.", pourquoi:"Child est un rebelle : au pluriel, c’est children, sans s.", n:2},
+   {q:"The ___ are at school.", r:"children", aussi:["kids"], faux:["childs","childrens"], fr:"Les enfants sont à l’école.", pourquoi:"Child est un rebelle : au pluriel, c’est children, sans s.", n:2},
    {q:"Pip has got two orange ___.", r:"feet", faux:["foots","feets"], fr:"Pip a deux pattes orange.", pourquoi:"Foot change de voyelle au pluriel : feet, sans s.", n:2},
    {q:"The shark has got a hundred ___.", r:"teeth", faux:["tooths","teeths"], fr:"Le requin a cent dents.", pourquoi:"Tooth change de voyelle au pluriel, comme foot : teeth.", n:3},
    {q:"Moss has got two ___.", r:"red pens", faux:["reds pens","red pen"], fr:"Moss a deux stylos rouges.", pourquoi:"L’adjectif ne prend jamais de s, seulement le nom : red pens.", n:3},
    {q:"The two ___ are captains.", r:"men", faux:["mans","mens"], fr:"Les deux hommes sont capitaines.", pourquoi:"Man devient men au pluriel, sans s.", n:3},
-   {q:"My ___ long.", r:"hair is", faux:["hairs are","hairs is"], fr:"Mes cheveux sont longs.", pourquoi:"Les cheveux, c’est hair, toujours au singulier : my hair is long.", n:3}
+   {q:"My ___ long.", r:"hair is", faux:["hairs are","hairs is"], fr:"Mes cheveux sont longs.", pourquoi:"Pour toute la chevelure, on dit hair, au singulier : my hair is long.", n:3}
   ],
   ordres:[
    {en:"The boxes are red.", fr:"Les boîtes sont rouges.", n:1},
@@ -152,11 +152,11 @@ grammaire:[
    {q:"There are ___ on the board.", r:"two words", faux:["one word","a word"], fr:"Il y a deux mots au tableau.", pourquoi:"There are annonce toujours un pluriel : two words.", n:3}
   ],
   ordres:[
-   {en:"There is a cat here.", fr:"Il y a un chat ici.", n:1},
+   {en:"There is a small cat.", fr:"Il y a un petit chat.", n:1},
    {en:"There are three books.", fr:"Il y a trois livres.", n:1},
    {en:"Is there a bell?", fr:"Y a-t-il une cloche ?", n:1},
    {en:"There isn't a computer.", fr:"Il n’y a pas d’ordinateur.", n:1},
-   {en:"There are three big bells here.", fr:"Il y a trois grosses cloches ici.", n:2},
+   {en:"There are three very big bells.", fr:"Il y a trois très grosses cloches.", n:2},
    {en:"There is a very big crab!", fr:"Il y a un très gros crabe !", n:2},
    {en:"Are there two owls at school?", fr:"Y a-t-il deux chouettes à l’école ?", n:2},
    {en:"There are thirty chairs in the big classroom.", fr:"Il y a trente chaises dans la grande classe.", n:3},
@@ -179,7 +179,7 @@ grammaire:[
    {q:"Pip is ___ the door.", r:"behind", faux:["between","under"], fr:"Pip est derrière la porte.", pourquoi:"Derrière se dit behind.", n:1},
    {q:"There's a parrot ___ your head!", r:"on", faux:["in","under"], fr:"Il y a un perroquet sur ta tête !", pourquoi:"Il est posé dessus : on. In your head, il serait dans ton cerveau !", n:1},
    {q:"The rubber is ___ the pencil case.", r:"in", faux:["on","behind"], fr:"La gomme est dans la trousse.", pourquoi:"À l’intérieur, c’est in.", n:1},
-   {q:"Moss is ___ the door.", r:"next to", faux:["next","next of"], fr:"Moss est à côté de la porte.", pourquoi:"À côté de se dit next to : n’oublie pas to.", n:2},
+   {q:"Moss is ___ the door.", r:"next to", aussi:["beside"], faux:["next","next of"], fr:"Moss est à côté de la porte.", pourquoi:"À côté de se dit next to : n’oublie pas to.", n:2},
    {q:"Bella is ___ the board.", r:"in front of", faux:["in front","behind"], fr:"Bella est devant le tableau.", pourquoi:"Devant se dit in front of, avec of à la fin.", n:2},
    {q:"The ruler is ___ the pen and the book.", r:"between", faux:["behind","next to"], fr:"La règle est entre le stylo et le livre.", pourquoi:"Entre deux choses, on utilise between.", n:2},
    {q:"___ the scissors?", r:"Where are", faux:["Where is","Who are"], fr:"Où sont les ciseaux ?", pourquoi:"Scissors est toujours au pluriel : Where are the scissors?", n:2},
@@ -223,7 +223,7 @@ dialogues:[
    {en:"My favourite subject is Monday.", ok:false, fr:"Ma matière préférée est lundi.", pourquoi:"Monday est un jour, pas une matière. L’histoire se dit history."},
    {en:"My favourite subject is history.", ok:true, fr:"Ma matière préférée est l’histoire."}
   ]},
-  {qui:"bella", en:"Me too! Have you got a pen and an exercise book?", fr:"Moi aussi ! As-tu un stylo et un cahier ?"},
+  {qui:"bella", en:"Mine too! Have you got a pen and an exercise book?", fr:"La mienne aussi ! As-tu un stylo et un cahier ?"},
   {consigne:"Tu as un stylo, mais pas de cahier.", choix:[
    {en:"I've got a pen, but I haven't got an exercise book.", ok:true, fr:"J’ai un stylo, mais je n’ai pas de cahier."},
    {en:"I've got a pen, but I'm not an exercise book.", ok:false, fr:"J’ai un stylo, mais je ne suis pas un cahier.", pourquoi:"I’m not veut dire « je ne suis pas ». Pour « je n’ai pas » : I haven’t got."},
@@ -284,7 +284,7 @@ textes:[
   {q:"When has Oscar got music?", qfr:"Quand Oscar a-t-il musique ?", r:"on Tuesday", faux:["on Monday","on Friday"], preuve:2, pourquoi:"On Tuesday = le mardi, avec Mr Drum."},
   {q:"Where is PE?", qfr:"Où a lieu l’EPS ?", r:"on the beach", faux:["in the classroom","on the boat"], preuve:3, pourquoi:"PE on the beach : du sport sur la plage, quelle chance !"},
   {q:"How many pupils are there in the class?", qfr:"Combien d’élèves y a-t-il dans la classe ?", r:"thirty", faux:["thirteen","forty"], preuve:4, pourquoi:"Thirty = trente. Forty, c’est le nombre de blagues !"},
-  {q:"What is Oscar's favourite day?", qfr:"Quel est le jour préféré d’Oscar ?", r:"Sunday", faux:["Friday","Saturday"], preuve:6, pourquoi:"Il préfère Sunday, le dimanche… le jour sans école."}
+  {q:"What is Oscar's favourite day?", qfr:"Quel est le jour préféré d’Oscar ?", r:"Sunday", faux:["Friday","Saturday"], preuve:6, pourquoi:"Il préfère Sunday, le dimanche… un jour sans école."}
  ]},
  {id:"bell-t2", titre:"Le mystère du cartable", phrases:[
   {en:"Look at my schoolbag. It is very strange!", fr:"Regarde mon cartable. Il est très étrange !"},
