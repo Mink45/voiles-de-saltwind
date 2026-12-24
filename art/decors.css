@@ -1,0 +1,39 @@
+/* Animations des décors : uniquement des transform, au rythme saccadé d'un dessin animé (steps).
+   Toutes avancent sur la même horloge (un cran = 0,125 s ou un multiple) : le navigateur ne redessine
+   donc que 8 fois par seconde au plus — garder cette règle si on change une durée. Tout s'arrête si la personne préfère
+   moins de mouvement, ou si un parent porte la classe « sans-anim ». */
+svg.scene, svg.bateau, svg.ile, svg.objet, svg.pavillon, svg.navire, svg.effet { display: block; max-width: 100%; }
+svg.scene { width: 100%; height: 100%; }
+svg.bateau, svg.navire, svg.pavillon { overflow: visible; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim-vague    { animation: dk-vague 4s steps(32) infinite alternate; }
+  .anim-vague.lent { animation-duration: 8s; animation-direction: alternate-reverse; }
+  .anim-nuage    { animation: dk-nuage 16s steps(32) infinite alternate; }
+  .anim-fanion   { transform-box: fill-box; transform-origin: 50% 0; animation: dk-fanion 1.5s steps(12) infinite alternate; }
+  .anim-fanion.drapeau { transform-origin: 0 50%; animation: dk-drapeau 1s steps(8) infinite alternate; }
+  .anim-flotte   { transform-box: fill-box; transform-origin: 50% 90%; animation: dk-flotte 2.5s steps(20) infinite alternate; }
+  .anim-cascade  { animation: dk-cascade .75s steps(6) infinite alternate; }
+  .anim-algue    { transform-box: fill-box; transform-origin: 50% 100%; animation: dk-algue 3s steps(24) infinite alternate; }
+  .anim-roue     { animation: dk-roue 24s steps(96) infinite; }
+  .anim-roue.inverse { animation-direction: reverse; }
+  .anim-cloche, .anim-pendule, .anim-hamac, .anim-coucou, .anim-aiguille { transform-box: view-box; }
+  .anim-cloche   { animation: dk-balance 1.5s steps(12) infinite alternate; }
+  .anim-pendule  { animation: dk-balance 1s steps(8) infinite alternate; }
+  .anim-hamac    { animation: dk-hamac 3s steps(24) infinite alternate; }
+  .anim-coucou   { animation: dk-coucou .75s steps(6) infinite alternate; }
+  .anim-aiguille { animation: dk-roue 60s steps(60) infinite; }
+}
+.sans-anim [class^="anim-"] { animation: none !important; }
+
+@keyframes dk-vague   { from { transform: translateX(-14px); } to { transform: translateX(22px); } }
+@keyframes dk-nuage   { from { transform: translateX(-10px); } to { transform: translateX(12px); } }
+@keyframes dk-fanion  { from { transform: skewX(-3deg); } to { transform: skewX(4deg); } }
+@keyframes dk-drapeau { from { transform: skewY(-3deg); } to { transform: skewY(3deg) scaleX(.96); } }
+@keyframes dk-flotte  { from { transform: translateY(2.5px) rotate(-.8deg); } to { transform: translateY(-2.5px) rotate(.8deg); } }
+@keyframes dk-cascade { from { transform: translateY(-5px); } to { transform: translateY(6px); } }
+@keyframes dk-algue   { from { transform: skewX(-4deg); } to { transform: skewX(5deg); } }
+@keyframes dk-roue    { to { transform: rotate(360deg); } }
+@keyframes dk-balance { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+@keyframes dk-hamac   { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
+@keyframes dk-coucou  { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
