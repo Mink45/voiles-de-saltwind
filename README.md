@@ -22,7 +22,8 @@ Le jeu fonctionne ensuite sans internet (laisser le jeu ouvert une minute en Wi-
 - `js/noyau.js` : sauvegarde, sons, voix, adaptation. `js/questions.js` : exercices. `js/jeux.js` : mini-jeux. `js/ecrans.js` : écrans et étapes.
 - `contenu/ile1.js` à `ile8.js` : tous les mots, règles, dialogues et histoires.
 - `art/` : dessins SVG, produits par du code. `voix/` : voix anglaises, fabriquées par `outils/voix.py`.
-- `essais/` : robot qui joue les étapes, captures, simulation de l'adaptation.
+- `essais/` : robot qui joue les étapes, captures, simulation de l'adaptation. Après une modification du contenu : `node essais/contenu.js` (une seule bonne réponse partout), `node essais/reponses.js` (réponses écrites), `node essais/voix.js` (chaque texte a sa voix).
+- Un texte anglais modifié utilise la voix de l'appareil tant que `outils/voix.py` n'a pas été relancé (voir l'aide au début du fichier).
 - À chaque mise à jour, augmenter le numéro de `CACHE` dans `sw.js` (et `VOIX` si les voix changent). La nouvelle version apparaît au deuxième lancement.
 
 ## Crédits

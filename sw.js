@@ -1,6 +1,6 @@
 // Permet de jouer sans internet. Changer le numéro à chaque mise à jour du jeu ;
 // changer VOIX seulement quand les fichiers voix/*.bin changent (ils sont lourds).
-const PREFIXE = "saltwind-", CACHE = PREFIXE + "jeu-2", VOIX = PREFIXE + "voix-1";
+const PREFIXE = "saltwind-", CACHE = PREFIXE + "jeu-3", VOIX = PREFIXE + "voix-1";
 const FICHIERS = ["./", "index.html", "style.css", "art/decors.css", "art/persos.js", "art/persos2.js", "art/decors.js", "art/objets.js",
   "contenu/ile1.js", "contenu/ile2.js", "contenu/ile3.js", "contenu/ile4.js", "contenu/ile5.js", "contenu/ile6.js", "contenu/ile7.js", "contenu/ile8.js",
   "js/noyau.js", "js/questions.js", "js/jeux.js", "js/ecrans.js", "police/bangers-latin-400-normal.woff2", "police/grandstander-latin-wght-normal.woff2", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
